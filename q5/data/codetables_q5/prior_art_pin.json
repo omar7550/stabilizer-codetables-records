@@ -1,0 +1,3153 @@
+{
+  "audit_date": "2026-12-04",
+  "checked_zero_q5_hit_sources": [
+    {
+      "date": "v1 2024-12-18 / v2 2025-05-19",
+      "note": "Only q=5 code in v1/v2 is [[11,0,6]]_5 (already in live codetables.de); v3 (2026-11-20) added 90 further q=5 triples.",
+      "reference": "arXiv:2412.13613v1 / v2"
+    },
+    {
+      "date": "2026-04-25",
+      "note": "Hermitian self-orthogonal NMDS [10,3,7]_25 -> [[10,4,3]]_5 and [20,4,16]_25 -> [[20,12,4]]_5; neither beats live codetables.de.",
+      "reference": "arXiv:2604.11350v2"
+    },
+    {
+      "date": "2024-08 to 2026-11",
+      "note": "Full LaTeX source extraction verified 0 q=5 stabilizer code triples for n<=50.",
+      "reference": "arXiv:2408.15558v1, 2507.17319v2, 2512.16482v1, 2607.02170, 2607.12242v3, 2609.31300v1, 2610.36700v1, 2611.13963v2, 2611.30654v1"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "Machine-checked bounds repository seeded with q=3 and q=4 only; 0 q=5 cells.",
+      "reference": "Brsanch/certbounds (Zenodo 10.5281/zenodo.24740076)"
+    },
+    {
+      "date": "2026-12-04",
+      "note": "No additional q=5 stabilizer records beyond Hashimoto and mizopl above.",
+      "reference": "Zenodo API (2024-05-01..2026-12-04) & QArena (qarena.ai/b/codetable)"
+    }
+  ],
+  "codetables_last_change": "23.05.2024",
+  "codetables_pin_sha256": "2d6851d1a0b6716e3ff1330a1b1341b54b83d4153a8fe23f62aee88fbd6b9972",
+  "paywalled_scope_note": "Open-access sources (arXiv LaTeX sources, GitHub, Zenodo, live codetables.de, QArena) were extracted in full; paywalled journal parameter tables without open arXiv versions (such as closed-access 2024-2026 articles in IEEE TIT, FFA, DCC, or IJTP) could not be directly inspected.",
+  "post2024_improved_cells_le_50": {
+    "11,1": {
+      "codetables_d_lower": 5,
+      "codetables_d_upper": 6,
+      "k": 1,
+      "n": 11,
+      "post2024_d_lower": 6,
+      "provenance": "Hashimoto_v1.2.1_parent(11,1,6)"
+    },
+    "12,0": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 7,
+      "k": 0,
+      "n": 12,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_parent(12,0,7)"
+    },
+    "15,0": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 8,
+      "k": 0,
+      "n": 15,
+      "post2024_d_lower": 8,
+      "provenance": "Extend(mizopl_2026(14,0,8))"
+    },
+    "19,0": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 10,
+      "k": 0,
+      "n": 19,
+      "post2024_d_lower": 10,
+      "provenance": "Extend(mizopl_2026(18,0,10))"
+    },
+    "19,7": {
+      "codetables_d_lower": 5,
+      "codetables_d_upper": 7,
+      "k": 7,
+      "n": 19,
+      "post2024_d_lower": 6,
+      "provenance": "Hashimoto_v1.2.1_parent(19,7,6)"
+    },
+    "20,0": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 11,
+      "k": 0,
+      "n": 20,
+      "post2024_d_lower": 10,
+      "provenance": "Extend(Extend(mizopl_2026(18,0,10)))"
+    },
+    "21,0": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 11,
+      "k": 0,
+      "n": 21,
+      "post2024_d_lower": 10,
+      "provenance": "Extend(Extend(Extend(mizopl_2026(18,0,10))))"
+    },
+    "21,6": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 8,
+      "k": 6,
+      "n": 21,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_trans(21,6,7)"
+    },
+    "21,7": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 8,
+      "k": 7,
+      "n": 21,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_parent(21,7,7)"
+    },
+    "22,7": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 8,
+      "k": 7,
+      "n": 22,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_trans(22,7,7)"
+    },
+    "24,12": {
+      "codetables_d_lower": 5,
+      "codetables_d_upper": 7,
+      "k": 12,
+      "n": 24,
+      "post2024_d_lower": 6,
+      "provenance": "Hashimoto_v1.2.1_parent(24,12,6)"
+    },
+    "25,12": {
+      "codetables_d_lower": 5,
+      "codetables_d_upper": 7,
+      "k": 12,
+      "n": 25,
+      "post2024_d_lower": 6,
+      "provenance": "Hashimoto_v1.2.1_trans(25,12,6)"
+    },
+    "25,13": {
+      "codetables_d_lower": 5,
+      "codetables_d_upper": 7,
+      "k": 13,
+      "n": 25,
+      "post2024_d_lower": 6,
+      "provenance": "Hashimoto_v1.2.1_parent(25,13,6)"
+    },
+    "27,11": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 9,
+      "k": 11,
+      "n": 27,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_trans(27,11,7)"
+    },
+    "28,10": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 10,
+      "k": 10,
+      "n": 28,
+      "post2024_d_lower": 8,
+      "provenance": "Hashimoto_v1.2.1_parent(28,10,8)"
+    },
+    "29,10": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 10,
+      "k": 10,
+      "n": 29,
+      "post2024_d_lower": 8,
+      "provenance": "Hashimoto_v1.2.1_trans(29,10,8)"
+    },
+    "30,13": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 9,
+      "k": 13,
+      "n": 30,
+      "post2024_d_lower": 7,
+      "provenance": "Shorten(arXiv:2412.13613v3(31,12,8))"
+    },
+    "30,5": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 13,
+      "k": 5,
+      "n": 30,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_parent(30,5,10)"
+    },
+    "31,12": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 10,
+      "k": 12,
+      "n": 31,
+      "post2024_d_lower": 8,
+      "provenance": "arXiv:2412.13613v3(31,12,8)"
+    },
+    "31,14": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 9,
+      "k": 14,
+      "n": 31,
+      "post2024_d_lower": 7,
+      "provenance": "arXiv:2412.13613v3(31,14,7)"
+    },
+    "31,15": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 9,
+      "k": 15,
+      "n": 31,
+      "post2024_d_lower": 7,
+      "provenance": "arXiv:2412.13613v3(31,15,7)"
+    },
+    "31,24": {
+      "codetables_d_lower": 3,
+      "codetables_d_upper": 4,
+      "k": 24,
+      "n": 31,
+      "post2024_d_lower": 4,
+      "provenance": "arXiv:2412.13613v3(31,24,4)"
+    },
+    "32,16": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 9,
+      "k": 16,
+      "n": 32,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_parent(32,16,7)"
+    },
+    "33,17": {
+      "codetables_d_lower": 6,
+      "codetables_d_upper": 8,
+      "k": 17,
+      "n": 33,
+      "post2024_d_lower": 7,
+      "provenance": "Hashimoto_v1.2.1_parent(33,17,7)"
+    },
+    "34,12": {
+      "codetables_d_lower": 8,
+      "codetables_d_upper": 12,
+      "k": 12,
+      "n": 34,
+      "post2024_d_lower": 9,
+      "provenance": "Hashimoto_v1.2.1_parent(34,12,9)"
+    },
+    "34,14": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 11,
+      "k": 14,
+      "n": 34,
+      "post2024_d_lower": 8,
+      "provenance": "Hashimoto_v1.2.1_parent(34,14,8)"
+    },
+    "35,12": {
+      "codetables_d_lower": 8,
+      "codetables_d_upper": 12,
+      "k": 12,
+      "n": 35,
+      "post2024_d_lower": 9,
+      "provenance": "Hashimoto_v1.2.1_trans(35,12,9)"
+    },
+    "36,7": {
+      "codetables_d_lower": 10,
+      "codetables_d_upper": 15,
+      "k": 7,
+      "n": 36,
+      "post2024_d_lower": 11,
+      "provenance": "Hashimoto_v1.2.1_parent(36,7,11)"
+    },
+    "39,0": {
+      "codetables_d_lower": 14,
+      "codetables_d_upper": 20,
+      "k": 0,
+      "n": 39,
+      "post2024_d_lower": 16,
+      "provenance": "Extend(arXiv:2405.15057v2(38,0,16))"
+    },
+    "40,0": {
+      "codetables_d_lower": 15,
+      "codetables_d_upper": 21,
+      "k": 0,
+      "n": 40,
+      "post2024_d_lower": 16,
+      "provenance": "Extend(Extend(arXiv:2405.15057v2(38,0,16)))"
+    },
+    "41,0": {
+      "codetables_d_lower": 15,
+      "codetables_d_upper": 21,
+      "k": 0,
+      "n": 41,
+      "post2024_d_lower": 16,
+      "provenance": "Extend(Extend(Extend(arXiv:2405.15057v2(38,0,16))))"
+    },
+    "41,7": {
+      "codetables_d_lower": 12,
+      "codetables_d_upper": 18,
+      "k": 7,
+      "n": 41,
+      "post2024_d_lower": 13,
+      "provenance": "Shorten(arXiv:2412.13613v3(42,6,14))"
+    },
+    "42,5": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 19,
+      "k": 5,
+      "n": 42,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(42,5,14)"
+    },
+    "42,6": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 19,
+      "k": 6,
+      "n": 42,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(42,6,14)"
+    },
+    "42,7": {
+      "codetables_d_lower": 12,
+      "codetables_d_upper": 18,
+      "k": 7,
+      "n": 42,
+      "post2024_d_lower": 13,
+      "provenance": "Shorten(arXiv:2412.13613v3(43,6,14))"
+    },
+    "43,0": {
+      "codetables_d_lower": 15,
+      "codetables_d_upper": 22,
+      "k": 0,
+      "n": 43,
+      "post2024_d_lower": 16,
+      "provenance": "Extend(Extend(Extend(Extend(Extend(arXiv:2405.15057v2(38,0,16))))))"
+    },
+    "43,6": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 19,
+      "k": 6,
+      "n": 43,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(43,6,14)"
+    },
+    "44,17": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 17,
+      "n": 44,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(44,17,10)"
+    },
+    "44,18": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 13,
+      "k": 18,
+      "n": 44,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_parent(44,18,10)"
+    },
+    "44,6": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 19,
+      "k": 6,
+      "n": 44,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(44,6,14)"
+    },
+    "45,15": {
+      "codetables_d_lower": 10,
+      "codetables_d_upper": 15,
+      "k": 15,
+      "n": 45,
+      "post2024_d_lower": 11,
+      "provenance": "Hashimoto_v1.2.1_parent(45,15,11)"
+    },
+    "45,18": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 18,
+      "n": 45,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(45,18,10)"
+    },
+    "45,6": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 20,
+      "k": 6,
+      "n": 45,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(45,6,14)"
+    },
+    "46,15": {
+      "codetables_d_lower": 10,
+      "codetables_d_upper": 16,
+      "k": 15,
+      "n": 46,
+      "post2024_d_lower": 11,
+      "provenance": "Hashimoto_v1.2.1_trans(46,15,11)"
+    },
+    "46,16": {
+      "codetables_d_lower": 10,
+      "codetables_d_upper": 15,
+      "k": 16,
+      "n": 46,
+      "post2024_d_lower": 11,
+      "provenance": "Hashimoto_v1.2.1_parent(46,16,11)"
+    },
+    "46,18": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 18,
+      "n": 46,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(46,18,10)"
+    },
+    "46,19": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 19,
+      "n": 46,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(46,19,10)"
+    },
+    "46,20": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 13,
+      "k": 20,
+      "n": 46,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_parent(46,20,10)"
+    },
+    "46,22": {
+      "codetables_d_lower": 8,
+      "codetables_d_upper": 12,
+      "k": 22,
+      "n": 46,
+      "post2024_d_lower": 9,
+      "provenance": "Hashimoto_v1.2.1_parent(46,22,9)"
+    },
+    "46,25": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 11,
+      "k": 25,
+      "n": 46,
+      "post2024_d_lower": 8,
+      "provenance": "Hashimoto_v1.2.1_trans(46,25,8)"
+    },
+    "46,26": {
+      "codetables_d_lower": 7,
+      "codetables_d_upper": 10,
+      "k": 26,
+      "n": 46,
+      "post2024_d_lower": 8,
+      "provenance": "Hashimoto_v1.2.1_parent(46,26,8)"
+    },
+    "46,6": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 20,
+      "k": 6,
+      "n": 46,
+      "post2024_d_lower": 14,
+      "provenance": "arXiv:2412.13613v3(46,6,14)"
+    },
+    "47,0": {
+      "codetables_d_lower": 16,
+      "codetables_d_upper": 24,
+      "k": 0,
+      "n": 47,
+      "post2024_d_lower": 18,
+      "provenance": "Extend(arXiv:2405.15057v2(46,0,18))"
+    },
+    "47,16": {
+      "codetables_d_lower": 10,
+      "codetables_d_upper": 16,
+      "k": 16,
+      "n": 47,
+      "post2024_d_lower": 11,
+      "provenance": "Hashimoto_v1.2.1_trans(47,16,11)"
+    },
+    "47,20": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 20,
+      "n": 47,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(47,20,10)"
+    },
+    "47,22": {
+      "codetables_d_lower": 8,
+      "codetables_d_upper": 13,
+      "k": 22,
+      "n": 47,
+      "post2024_d_lower": 9,
+      "provenance": "Hashimoto_v1.2.1_trans(47,22,9)"
+    },
+    "47,23": {
+      "codetables_d_lower": 8,
+      "codetables_d_upper": 12,
+      "k": 23,
+      "n": 47,
+      "post2024_d_lower": 9,
+      "provenance": "Hashimoto_v1.2.1_trans(47,23,9)"
+    },
+    "47,4": {
+      "codetables_d_lower": 14,
+      "codetables_d_upper": 22,
+      "k": 4,
+      "n": 47,
+      "post2024_d_lower": 15,
+      "provenance": "Shorten(arXiv:2412.13613v3(48,3,16))"
+    },
+    "47,7": {
+      "codetables_d_lower": 13,
+      "codetables_d_upper": 20,
+      "k": 7,
+      "n": 47,
+      "post2024_d_lower": 14,
+      "provenance": "Shorten(arXiv:2412.13613v3(48,6,15))"
+    },
+    "48,0": {
+      "codetables_d_lower": 16,
+      "codetables_d_upper": 25,
+      "k": 0,
+      "n": 48,
+      "post2024_d_lower": 18,
+      "provenance": "Extend(Extend(arXiv:2405.15057v2(46,0,18)))"
+    },
+    "48,21": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 21,
+      "n": 48,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(48,21,10)"
+    },
+    "48,22": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 13,
+      "k": 22,
+      "n": 48,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_parent(48,22,10)"
+    },
+    "48,3": {
+      "codetables_d_lower": 15,
+      "codetables_d_upper": 23,
+      "k": 3,
+      "n": 48,
+      "post2024_d_lower": 16,
+      "provenance": "arXiv:2412.13613v3(48,3,16)"
+    },
+    "48,5": {
+      "codetables_d_lower": 14,
+      "codetables_d_upper": 22,
+      "k": 5,
+      "n": 48,
+      "post2024_d_lower": 15,
+      "provenance": "arXiv:2412.13613v3(48,5,15)"
+    },
+    "48,6": {
+      "codetables_d_lower": 14,
+      "codetables_d_upper": 21,
+      "k": 6,
+      "n": 48,
+      "post2024_d_lower": 15,
+      "provenance": "arXiv:2412.13613v3(48,6,15)"
+    },
+    "49,0": {
+      "codetables_d_lower": 16,
+      "codetables_d_upper": 25,
+      "k": 0,
+      "n": 49,
+      "post2024_d_lower": 18,
+      "provenance": "Extend(Extend(Extend(arXiv:2405.15057v2(46,0,18))))"
+    },
+    "49,15": {
+      "codetables_d_lower": 11,
+      "codetables_d_upper": 17,
+      "k": 15,
+      "n": 49,
+      "post2024_d_lower": 12,
+      "provenance": "Shorten(Shorten(arXiv:2412.13613v3(51,13,14)))"
+    },
+    "49,21": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 21,
+      "n": 49,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(49,21,10)"
+    },
+    "49,22": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 22,
+      "n": 49,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(49,22,10)"
+    },
+    "49,3": {
+      "codetables_d_lower": 15,
+      "codetables_d_upper": 23,
+      "k": 3,
+      "n": 49,
+      "post2024_d_lower": 16,
+      "provenance": "arXiv:2412.13613v3(49,3,16)"
+    },
+    "49,6": {
+      "codetables_d_lower": 14,
+      "codetables_d_upper": 22,
+      "k": 6,
+      "n": 49,
+      "post2024_d_lower": 15,
+      "provenance": "arXiv:2412.13613v3(49,6,15)"
+    },
+    "50,0": {
+      "codetables_d_lower": 17,
+      "codetables_d_upper": 25,
+      "k": 0,
+      "n": 50,
+      "post2024_d_lower": 18,
+      "provenance": "Extend(Extend(Extend(Extend(arXiv:2405.15057v2(46,0,18)))))"
+    },
+    "50,12": {
+      "codetables_d_lower": 12,
+      "codetables_d_upper": 19,
+      "k": 12,
+      "n": 50,
+      "post2024_d_lower": 13,
+      "provenance": "Shorten(arXiv:2412.13613v3(51,11,14))"
+    },
+    "50,13": {
+      "codetables_d_lower": 12,
+      "codetables_d_upper": 19,
+      "k": 13,
+      "n": 50,
+      "post2024_d_lower": 13,
+      "provenance": "Shorten(arXiv:2412.13613v3(51,12,14))"
+    },
+    "50,14": {
+      "codetables_d_lower": 12,
+      "codetables_d_upper": 18,
+      "k": 14,
+      "n": 50,
+      "post2024_d_lower": 13,
+      "provenance": "Shorten(arXiv:2412.13613v3(51,13,14))"
+    },
+    "50,21": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 15,
+      "k": 21,
+      "n": 50,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(50,21,10)"
+    },
+    "50,22": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 22,
+      "n": 50,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(50,22,10)"
+    },
+    "50,23": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 14,
+      "k": 23,
+      "n": 50,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_trans(50,23,10)"
+    },
+    "50,24": {
+      "codetables_d_lower": 9,
+      "codetables_d_upper": 13,
+      "k": 24,
+      "n": 50,
+      "post2024_d_lower": 10,
+      "provenance": "Hashimoto_v1.2.1_parent(50,24,10)"
+    }
+  },
+  "propagation_rules_checked": [
+    "Extend/Lengthen: [[n,k,d]]_5 -> [[n+1,k,d]]_5",
+    "Subcode: [[n,k,d]]_5 -> [[n,k-1,d]]_5 (k >= 1)",
+    "Shorten (pure): [[n,k,d]]_5 -> [[n-1,k+1,d-1]]_5 (d >= 2)",
+    "Puncture (pure): [[n,k,d]]_5 -> [[n-1,k,d-1]]_5 (d >= 2)"
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "commit_sha_main": "bb3d3e13307e06f13d4043881acb558fd026ddb8",
+      "date": "2026-11-28",
+      "id": "hashimoto_qecc_codetables_2026",
+      "impact_report_sha256": "22270d6ba3e2446f1ee3ced051308a2cc9a064a690b3708fe79c2633a1dbae35",
+      "q5_parent_triples": [
+        [
+          11,
+          1,
+          6
+        ],
+        [
+          12,
+          0,
+          7
+        ],
+        [
+          19,
+          7,
+          6
+        ],
+        [
+          21,
+          7,
+          7
+        ],
+        [
+          24,
+          12,
+          6
+        ],
+        [
+          25,
+          13,
+          6
+        ],
+        [
+          28,
+          10,
+          8
+        ],
+        [
+          30,
+          5,
+          10
+        ],
+        [
+          32,
+          16,
+          7
+        ],
+        [
+          33,
+          17,
+          7
+        ],
+        [
+          34,
+          12,
+          9
+        ],
+        [
+          34,
+          14,
+          8
+        ],
+        [
+          36,
+          7,
+          11
+        ],
+        [
+          44,
+          18,
+          10
+        ],
+        [
+          45,
+          15,
+          11
+        ],
+        [
+          46,
+          16,
+          11
+        ],
+        [
+          46,
+          20,
+          10
+        ],
+        [
+          46,
+          22,
+          9
+        ],
+        [
+          46,
+          26,
+          8
+        ],
+        [
+          48,
+          22,
+          10
+        ],
+        [
+          50,
+          24,
+          10
+        ],
+        [
+          52,
+          18,
+          12
+        ],
+        [
+          52,
+          20,
+          12
+        ],
+        [
+          52,
+          32,
+          8
+        ],
+        [
+          58,
+          31,
+          9
+        ],
+        [
+          58,
+          35,
+          8
+        ],
+        [
+          60,
+          30,
+          10
+        ],
+        [
+          70,
+          42,
+          9
+        ],
+        [
+          71,
+          43,
+          9
+        ],
+        [
+          72,
+          44,
+          9
+        ],
+        [
+          72,
+          48,
+          8
+        ],
+        [
+          73,
+          49,
+          8
+        ],
+        [
+          75,
+          47,
+          9
+        ],
+        [
+          76,
+          52,
+          8
+        ],
+        [
+          83,
+          61,
+          7
+        ],
+        [
+          84,
+          61,
+          7
+        ],
+        [
+          84,
+          63,
+          7
+        ],
+        [
+          85,
+          63,
+          7
+        ],
+        [
+          86,
+          64,
+          7
+        ],
+        [
+          93,
+          71,
+          7
+        ],
+        [
+          94,
+          72,
+          7
+        ],
+        [
+          99,
+          77,
+          7
+        ]
+      ],
+      "q5_transitive_claimed_triples": [
+        [
+          11,
+          1,
+          6
+        ],
+        [
+          12,
+          0,
+          7
+        ],
+        [
+          19,
+          7,
+          6
+        ],
+        [
+          21,
+          6,
+          7
+        ],
+        [
+          21,
+          7,
+          7
+        ],
+        [
+          22,
+          7,
+          7
+        ],
+        [
+          24,
+          12,
+          6
+        ],
+        [
+          25,
+          12,
+          6
+        ],
+        [
+          25,
+          13,
+          6
+        ],
+        [
+          27,
+          11,
+          7
+        ],
+        [
+          28,
+          10,
+          8
+        ],
+        [
+          29,
+          10,
+          8
+        ],
+        [
+          30,
+          5,
+          10
+        ],
+        [
+          32,
+          16,
+          7
+        ],
+        [
+          33,
+          17,
+          7
+        ],
+        [
+          34,
+          12,
+          9
+        ],
+        [
+          34,
+          14,
+          8
+        ],
+        [
+          35,
+          12,
+          9
+        ],
+        [
+          36,
+          7,
+          11
+        ],
+        [
+          44,
+          17,
+          10
+        ],
+        [
+          44,
+          18,
+          10
+        ],
+        [
+          45,
+          15,
+          11
+        ],
+        [
+          45,
+          18,
+          10
+        ],
+        [
+          46,
+          15,
+          11
+        ],
+        [
+          46,
+          16,
+          11
+        ],
+        [
+          46,
+          18,
+          10
+        ],
+        [
+          46,
+          19,
+          10
+        ],
+        [
+          46,
+          20,
+          10
+        ],
+        [
+          46,
+          22,
+          9
+        ],
+        [
+          46,
+          25,
+          8
+        ],
+        [
+          46,
+          26,
+          8
+        ],
+        [
+          47,
+          16,
+          11
+        ],
+        [
+          47,
+          20,
+          10
+        ],
+        [
+          47,
+          22,
+          9
+        ],
+        [
+          47,
+          23,
+          9
+        ],
+        [
+          48,
+          21,
+          10
+        ],
+        [
+          48,
+          22,
+          10
+        ],
+        [
+          49,
+          21,
+          10
+        ],
+        [
+          49,
+          22,
+          10
+        ],
+        [
+          50,
+          21,
+          10
+        ],
+        [
+          50,
+          22,
+          10
+        ],
+        [
+          50,
+          23,
+          10
+        ],
+        [
+          50,
+          24,
+          10
+        ],
+        [
+          51,
+          19,
+          11
+        ],
+        [
+          51,
+          20,
+          11
+        ],
+        [
+          51,
+          21,
+          11
+        ],
+        [
+          51,
+          24,
+          10
+        ],
+        [
+          52,
+          17,
+          12
+        ],
+        [
+          52,
+          18,
+          12
+        ],
+        [
+          52,
+          19,
+          12
+        ],
+        [
+          52,
+          20,
+          12
+        ],
+        [
+          52,
+          32,
+          8
+        ],
+        [
+          53,
+          18,
+          12
+        ],
+        [
+          53,
+          19,
+          12
+        ],
+        [
+          53,
+          20,
+          12
+        ],
+        [
+          54,
+          19,
+          12
+        ],
+        [
+          54,
+          20,
+          12
+        ],
+        [
+          55,
+          20,
+          12
+        ],
+        [
+          58,
+          31,
+          9
+        ],
+        [
+          58,
+          35,
+          8
+        ],
+        [
+          60,
+          30,
+          10
+        ],
+        [
+          70,
+          42,
+          9
+        ],
+        [
+          71,
+          42,
+          9
+        ],
+        [
+          71,
+          43,
+          9
+        ],
+        [
+          72,
+          43,
+          9
+        ],
+        [
+          72,
+          44,
+          9
+        ],
+        [
+          72,
+          47,
+          8
+        ],
+        [
+          72,
+          48,
+          8
+        ],
+        [
+          73,
+          44,
+          9
+        ],
+        [
+          73,
+          48,
+          8
+        ],
+        [
+          73,
+          49,
+          8
+        ],
+        [
+          75,
+          46,
+          9
+        ],
+        [
+          75,
+          47,
+          9
+        ],
+        [
+          76,
+          47,
+          9
+        ],
+        [
+          76,
+          51,
+          8
+        ],
+        [
+          76,
+          52,
+          8
+        ],
+        [
+          77,
+          52,
+          8
+        ],
+        [
+          83,
+          61,
+          7
+        ],
+        [
+          84,
+          61,
+          7
+        ],
+        [
+          84,
+          62,
+          7
+        ],
+        [
+          84,
+          63,
+          7
+        ],
+        [
+          85,
+          62,
+          7
+        ],
+        [
+          85,
+          63,
+          7
+        ],
+        [
+          86,
+          63,
+          7
+        ],
+        [
+          86,
+          64,
+          7
+        ],
+        [
+          87,
+          64,
+          7
+        ],
+        [
+          93,
+          70,
+          7
+        ],
+        [
+          93,
+          71,
+          7
+        ],
+        [
+          94,
+          71,
+          7
+        ],
+        [
+          94,
+          72,
+          7
+        ],
+        [
+          95,
+          72,
+          7
+        ],
+        [
+          99,
+          76,
+          7
+        ],
+        [
+          99,
+          77,
+          7
+        ]
+      ],
+      "reference": "K. Hashimoto, ramuza0113-sketch/qecc-codetables-2026 (v1.2.1 / main)",
+      "tag_v1_2_1_sha": "a448048b8c4c054de26952abf9d605e98203ec8a",
+      "venue": "GitHub & Zenodo",
+      "zenodo_dois": [
+        "10.5281/zenodo.24617669",
+        "10.5281/zenodo.24624905"
+      ]
+    },
+    {
+      "commit_sha_main": "5bf14dbcee07e091dcc17d763c3ceabc02665303",
+      "date": "2026-11-29",
+      "id": "mizopl_clss_quantum_ame_mds",
+      "q5_triples": [
+        [
+          13,
+          1,
+          7
+        ],
+        [
+          13,
+          0,
+          7
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          17,
+          0,
+          9
+        ],
+        [
+          18,
+          0,
+          10
+        ]
+      ],
+      "reference": "mizopl/clss-quantum-ame-mds (v1.0.0)",
+      "venue": "GitHub & Zenodo",
+      "zenodo_dois": [
+        "10.5281/zenodo.24651265"
+      ]
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "v1 2024-05-23 / v2 2024-09-06 / IEEE TIT 71(1):499-517 (Jan 2025)",
+      "description": "Ezerman, Grassl, Ling, Ozbudak, Ozkaya (Nearly Self-Orthogonal Quasi-Twisted Codes). Note: [[32,26,5]]_5 appears only as a refutation of an erroneous Singleton-violating entry in Guan et al. 2022 and is excluded.",
+      "id": "arxiv_2405_15057v2",
+      "q5_triples_all": [
+        [
+          18,
+          6,
+          6
+        ],
+        [
+          20,
+          8,
+          6
+        ],
+        [
+          22,
+          2,
+          9
+        ],
+        [
+          22,
+          10,
+          6
+        ],
+        [
+          24,
+          0,
+          11
+        ],
+        [
+          24,
+          11,
+          6
+        ],
+        [
+          26,
+          4,
+          10
+        ],
+        [
+          26,
+          6,
+          9
+        ],
+        [
+          27,
+          9,
+          8
+        ],
+        [
+          28,
+          12,
+          7
+        ],
+        [
+          31,
+          7,
+          10
+        ],
+        [
+          31,
+          9,
+          9
+        ],
+        [
+          33,
+          11,
+          9
+        ],
+        [
+          33,
+          13,
+          8
+        ],
+        [
+          34,
+          2,
+          13
+        ],
+        [
+          34,
+          18,
+          7
+        ],
+        [
+          35,
+          15,
+          8
+        ],
+        [
+          36,
+          10,
+          10
+        ],
+        [
+          36,
+          16,
+          8
+        ],
+        [
+          37,
+          1,
+          15
+        ],
+        [
+          38,
+          0,
+          16
+        ],
+        [
+          38,
+          2,
+          14
+        ],
+        [
+          39,
+          7,
+          12
+        ],
+        [
+          39,
+          11,
+          11
+        ],
+        [
+          39,
+          13,
+          10
+        ],
+        [
+          39,
+          16,
+          9
+        ],
+        [
+          39,
+          19,
+          8
+        ],
+        [
+          40,
+          6,
+          13
+        ],
+        [
+          40,
+          14,
+          10
+        ],
+        [
+          40,
+          16,
+          9
+        ],
+        [
+          41,
+          9,
+          12
+        ],
+        [
+          41,
+          17,
+          9
+        ],
+        [
+          41,
+          21,
+          8
+        ],
+        [
+          42,
+          16,
+          10
+        ],
+        [
+          42,
+          20,
+          9
+        ],
+        [
+          43,
+          5,
+          14
+        ],
+        [
+          43,
+          7,
+          13
+        ],
+        [
+          44,
+          0,
+          16
+        ],
+        [
+          44,
+          2,
+          16
+        ],
+        [
+          44,
+          12,
+          12
+        ],
+        [
+          44,
+          14,
+          11
+        ],
+        [
+          44,
+          24,
+          8
+        ],
+        [
+          45,
+          13,
+          12
+        ],
+        [
+          45,
+          21,
+          9
+        ],
+        [
+          46,
+          0,
+          18
+        ],
+        [
+          47,
+          11,
+          13
+        ],
+        [
+          48,
+          10,
+          14
+        ],
+        [
+          52,
+          22,
+          11
+        ],
+        [
+          52,
+          28,
+          9
+        ],
+        [
+          53,
+          27,
+          9
+        ],
+        [
+          54,
+          22,
+          11
+        ],
+        [
+          54,
+          28,
+          9
+        ],
+        [
+          55,
+          29,
+          9
+        ],
+        [
+          56,
+          24,
+          11
+        ],
+        [
+          56,
+          34,
+          8
+        ],
+        [
+          58,
+          28,
+          11
+        ],
+        [
+          59,
+          31,
+          9
+        ],
+        [
+          59,
+          36,
+          8
+        ],
+        [
+          66,
+          44,
+          8
+        ],
+        [
+          68,
+          48,
+          7
+        ],
+        [
+          69,
+          35,
+          11
+        ],
+        [
+          69,
+          41,
+          9
+        ],
+        [
+          69,
+          45,
+          8
+        ],
+        [
+          71,
+          50,
+          7
+        ],
+        [
+          72,
+          50,
+          7
+        ],
+        [
+          74,
+          50,
+          8
+        ],
+        [
+          77,
+          57,
+          7
+        ],
+        [
+          78,
+          50,
+          9
+        ],
+        [
+          78,
+          54,
+          8
+        ],
+        [
+          78,
+          58,
+          7
+        ],
+        [
+          81,
+          59,
+          7
+        ],
+        [
+          82,
+          54,
+          9
+        ],
+        [
+          82,
+          60,
+          7
+        ],
+        [
+          88,
+          68,
+          7
+        ],
+        [
+          89,
+          65,
+          8
+        ],
+        [
+          91,
+          63,
+          9
+        ],
+        [
+          91,
+          67,
+          8
+        ],
+        [
+          91,
+          69,
+          7
+        ],
+        [
+          95,
+          65,
+          9
+        ],
+        [
+          100,
+          78,
+          7
+        ]
+      ],
+      "q5_triples_count": 80,
+      "q5_triples_le_50": [
+        [
+          18,
+          6,
+          6
+        ],
+        [
+          20,
+          8,
+          6
+        ],
+        [
+          22,
+          2,
+          9
+        ],
+        [
+          22,
+          10,
+          6
+        ],
+        [
+          24,
+          0,
+          11
+        ],
+        [
+          24,
+          11,
+          6
+        ],
+        [
+          26,
+          4,
+          10
+        ],
+        [
+          26,
+          6,
+          9
+        ],
+        [
+          27,
+          9,
+          8
+        ],
+        [
+          28,
+          12,
+          7
+        ],
+        [
+          31,
+          7,
+          10
+        ],
+        [
+          31,
+          9,
+          9
+        ],
+        [
+          33,
+          11,
+          9
+        ],
+        [
+          33,
+          13,
+          8
+        ],
+        [
+          34,
+          2,
+          13
+        ],
+        [
+          34,
+          18,
+          7
+        ],
+        [
+          35,
+          15,
+          8
+        ],
+        [
+          36,
+          10,
+          10
+        ],
+        [
+          36,
+          16,
+          8
+        ],
+        [
+          37,
+          1,
+          15
+        ],
+        [
+          38,
+          0,
+          16
+        ],
+        [
+          38,
+          2,
+          14
+        ],
+        [
+          39,
+          7,
+          12
+        ],
+        [
+          39,
+          11,
+          11
+        ],
+        [
+          39,
+          13,
+          10
+        ],
+        [
+          39,
+          16,
+          9
+        ],
+        [
+          39,
+          19,
+          8
+        ],
+        [
+          40,
+          6,
+          13
+        ],
+        [
+          40,
+          14,
+          10
+        ],
+        [
+          40,
+          16,
+          9
+        ],
+        [
+          41,
+          9,
+          12
+        ],
+        [
+          41,
+          17,
+          9
+        ],
+        [
+          41,
+          21,
+          8
+        ],
+        [
+          42,
+          16,
+          10
+        ],
+        [
+          42,
+          20,
+          9
+        ],
+        [
+          43,
+          5,
+          14
+        ],
+        [
+          43,
+          7,
+          13
+        ],
+        [
+          44,
+          0,
+          16
+        ],
+        [
+          44,
+          2,
+          16
+        ],
+        [
+          44,
+          12,
+          12
+        ],
+        [
+          44,
+          14,
+          11
+        ],
+        [
+          44,
+          24,
+          8
+        ],
+        [
+          45,
+          13,
+          12
+        ],
+        [
+          45,
+          21,
+          9
+        ],
+        [
+          46,
+          0,
+          18
+        ],
+        [
+          47,
+          11,
+          13
+        ],
+        [
+          48,
+          10,
+          14
+        ]
+      ],
+      "reference": "arXiv:2405.15057v2",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [
+        [
+          31,
+          12,
+          8
+        ],
+        [
+          31,
+          14,
+          7
+        ],
+        [
+          31,
+          15,
+          7
+        ],
+        [
+          31,
+          24,
+          4
+        ],
+        [
+          42,
+          5,
+          14
+        ],
+        [
+          42,
+          6,
+          14
+        ],
+        [
+          43,
+          6,
+          14
+        ],
+        [
+          44,
+          6,
+          14
+        ],
+        [
+          44,
+          17,
+          10
+        ],
+        [
+          45,
+          6,
+          14
+        ],
+        [
+          46,
+          6,
+          14
+        ],
+        [
+          48,
+          3,
+          16
+        ],
+        [
+          48,
+          5,
+          15
+        ],
+        [
+          48,
+          6,
+          15
+        ],
+        [
+          49,
+          3,
+          16
+        ],
+        [
+          49,
+          6,
+          15
+        ]
+      ],
+      "date": "v1 2024-12-18 / v2 2025-05-19 / v3 2026-11-20",
+      "description": "Bag, Dinh, Panario (New Nonbinary Quantum Codes from Quasi-Twisted Codes with Scalar and Matrix Twists).",
+      "id": "arxiv_2412_13613v3",
+      "q5_triples_all": [
+        [
+          11,
+          0,
+          6
+        ],
+        [
+          31,
+          12,
+          8
+        ],
+        [
+          31,
+          14,
+          7
+        ],
+        [
+          31,
+          15,
+          7
+        ],
+        [
+          31,
+          24,
+          4
+        ],
+        [
+          42,
+          5,
+          14
+        ],
+        [
+          42,
+          6,
+          14
+        ],
+        [
+          43,
+          6,
+          14
+        ],
+        [
+          44,
+          6,
+          14
+        ],
+        [
+          44,
+          17,
+          10
+        ],
+        [
+          45,
+          6,
+          14
+        ],
+        [
+          46,
+          6,
+          14
+        ],
+        [
+          48,
+          3,
+          16
+        ],
+        [
+          48,
+          5,
+          15
+        ],
+        [
+          48,
+          6,
+          15
+        ],
+        [
+          49,
+          3,
+          16
+        ],
+        [
+          49,
+          6,
+          15
+        ],
+        [
+          51,
+          11,
+          14
+        ],
+        [
+          51,
+          12,
+          14
+        ],
+        [
+          51,
+          13,
+          14
+        ],
+        [
+          52,
+          9,
+          15
+        ],
+        [
+          52,
+          10,
+          15
+        ],
+        [
+          52,
+          11,
+          14
+        ],
+        [
+          52,
+          11,
+          15
+        ],
+        [
+          52,
+          12,
+          15
+        ],
+        [
+          52,
+          13,
+          14
+        ],
+        [
+          52,
+          14,
+          14
+        ],
+        [
+          52,
+          15,
+          13
+        ],
+        [
+          52,
+          16,
+          13
+        ],
+        [
+          52,
+          17,
+          12
+        ],
+        [
+          52,
+          18,
+          12
+        ],
+        [
+          52,
+          19,
+          12
+        ],
+        [
+          52,
+          20,
+          12
+        ],
+        [
+          52,
+          32,
+          8
+        ],
+        [
+          53,
+          10,
+          15
+        ],
+        [
+          53,
+          11,
+          15
+        ],
+        [
+          53,
+          12,
+          14
+        ],
+        [
+          53,
+          12,
+          15
+        ],
+        [
+          53,
+          13,
+          14
+        ],
+        [
+          53,
+          14,
+          14
+        ],
+        [
+          53,
+          15,
+          13
+        ],
+        [
+          53,
+          16,
+          13
+        ],
+        [
+          53,
+          18,
+          12
+        ],
+        [
+          53,
+          19,
+          12
+        ],
+        [
+          53,
+          20,
+          12
+        ],
+        [
+          54,
+          11,
+          15
+        ],
+        [
+          54,
+          12,
+          15
+        ],
+        [
+          54,
+          13,
+          14
+        ],
+        [
+          54,
+          14,
+          14
+        ],
+        [
+          54,
+          15,
+          13
+        ],
+        [
+          54,
+          16,
+          13
+        ],
+        [
+          54,
+          19,
+          12
+        ],
+        [
+          54,
+          20,
+          12
+        ],
+        [
+          55,
+          14,
+          14
+        ],
+        [
+          55,
+          16,
+          13
+        ],
+        [
+          55,
+          20,
+          12
+        ],
+        [
+          71,
+          40,
+          10
+        ],
+        [
+          71,
+          41,
+          10
+        ],
+        [
+          71,
+          42,
+          9
+        ],
+        [
+          71,
+          43,
+          9
+        ],
+        [
+          71,
+          44,
+          9
+        ],
+        [
+          71,
+          45,
+          9
+        ],
+        [
+          71,
+          46,
+          8
+        ],
+        [
+          71,
+          51,
+          7
+        ],
+        [
+          72,
+          41,
+          10
+        ],
+        [
+          72,
+          45,
+          9
+        ],
+        [
+          72,
+          51,
+          7
+        ],
+        [
+          73,
+          45,
+          9
+        ],
+        [
+          74,
+          45,
+          9
+        ],
+        [
+          78,
+          51,
+          9
+        ],
+        [
+          79,
+          51,
+          9
+        ],
+        [
+          80,
+          51,
+          9
+        ],
+        [
+          84,
+          61,
+          7
+        ],
+        [
+          84,
+          62,
+          7
+        ],
+        [
+          85,
+          62,
+          7
+        ],
+        [
+          91,
+          70,
+          7
+        ],
+        [
+          91,
+          71,
+          7
+        ],
+        [
+          92,
+          70,
+          7
+        ],
+        [
+          92,
+          71,
+          7
+        ],
+        [
+          93,
+          64,
+          9
+        ],
+        [
+          93,
+          65,
+          9
+        ],
+        [
+          93,
+          68,
+          8
+        ],
+        [
+          93,
+          70,
+          7
+        ],
+        [
+          93,
+          71,
+          7
+        ],
+        [
+          93,
+          72,
+          7
+        ],
+        [
+          94,
+          65,
+          9
+        ],
+        [
+          94,
+          68,
+          8
+        ],
+        [
+          94,
+          71,
+          7
+        ],
+        [
+          94,
+          72,
+          7
+        ],
+        [
+          95,
+          68,
+          8
+        ],
+        [
+          95,
+          72,
+          7
+        ]
+      ],
+      "q5_triples_count": 91,
+      "q5_triples_le_50": [
+        [
+          11,
+          0,
+          6
+        ],
+        [
+          31,
+          12,
+          8
+        ],
+        [
+          31,
+          14,
+          7
+        ],
+        [
+          31,
+          15,
+          7
+        ],
+        [
+          31,
+          24,
+          4
+        ],
+        [
+          42,
+          5,
+          14
+        ],
+        [
+          42,
+          6,
+          14
+        ],
+        [
+          43,
+          6,
+          14
+        ],
+        [
+          44,
+          6,
+          14
+        ],
+        [
+          44,
+          17,
+          10
+        ],
+        [
+          45,
+          6,
+          14
+        ],
+        [
+          46,
+          6,
+          14
+        ],
+        [
+          48,
+          3,
+          16
+        ],
+        [
+          48,
+          5,
+          15
+        ],
+        [
+          48,
+          6,
+          15
+        ],
+        [
+          49,
+          3,
+          16
+        ],
+        [
+          49,
+          6,
+          15
+        ]
+      ],
+      "reference": "arXiv:2412.13613v3",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "2026-06-12",
+      "description": "Quantum codes and optimal pure quantum (r,delta)-LRCs via the MP construction.",
+      "id": "arxiv_2606_14253v1",
+      "q5_triples_all": [
+        [
+          44,
+          5,
+          14
+        ],
+        [
+          44,
+          6,
+          13
+        ],
+        [
+          44,
+          7,
+          13
+        ],
+        [
+          44,
+          8,
+          12
+        ],
+        [
+          44,
+          17,
+          9
+        ],
+        [
+          44,
+          18,
+          9
+        ],
+        [
+          45,
+          6,
+          13
+        ],
+        [
+          45,
+          8,
+          12
+        ],
+        [
+          45,
+          18,
+          9
+        ],
+        [
+          50,
+          1,
+          17
+        ],
+        [
+          50,
+          2,
+          16
+        ],
+        [
+          50,
+          7,
+          14
+        ],
+        [
+          50,
+          8,
+          14
+        ],
+        [
+          50,
+          13,
+          12
+        ],
+        [
+          50,
+          14,
+          12
+        ],
+        [
+          50,
+          19,
+          10
+        ],
+        [
+          50,
+          20,
+          10
+        ],
+        [
+          50,
+          24,
+          9
+        ],
+        [
+          50,
+          26,
+          9
+        ],
+        [
+          50,
+          30,
+          8
+        ],
+        [
+          50,
+          32,
+          7
+        ],
+        [
+          50,
+          36,
+          6
+        ],
+        [
+          50,
+          38,
+          5
+        ],
+        [
+          51,
+          2,
+          17
+        ],
+        [
+          51,
+          8,
+          14
+        ],
+        [
+          51,
+          14,
+          12
+        ],
+        [
+          51,
+          20,
+          10
+        ],
+        [
+          75,
+          41,
+          10
+        ],
+        [
+          75,
+          49,
+          8
+        ],
+        [
+          75,
+          57,
+          6
+        ]
+      ],
+      "q5_triples_count": 30,
+      "q5_triples_le_50": [
+        [
+          44,
+          5,
+          14
+        ],
+        [
+          44,
+          6,
+          13
+        ],
+        [
+          44,
+          7,
+          13
+        ],
+        [
+          44,
+          8,
+          12
+        ],
+        [
+          44,
+          17,
+          9
+        ],
+        [
+          44,
+          18,
+          9
+        ],
+        [
+          45,
+          6,
+          13
+        ],
+        [
+          45,
+          8,
+          12
+        ],
+        [
+          45,
+          18,
+          9
+        ],
+        [
+          50,
+          1,
+          17
+        ],
+        [
+          50,
+          2,
+          16
+        ],
+        [
+          50,
+          7,
+          14
+        ],
+        [
+          50,
+          8,
+          14
+        ],
+        [
+          50,
+          13,
+          12
+        ],
+        [
+          50,
+          14,
+          12
+        ],
+        [
+          50,
+          19,
+          10
+        ],
+        [
+          50,
+          20,
+          10
+        ],
+        [
+          50,
+          24,
+          9
+        ],
+        [
+          50,
+          26,
+          9
+        ],
+        [
+          50,
+          30,
+          8
+        ],
+        [
+          50,
+          32,
+          7
+        ],
+        [
+          50,
+          36,
+          6
+        ],
+        [
+          50,
+          38,
+          5
+        ]
+      ],
+      "reference": "arXiv:2606.14253v1",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "2025-03-17",
+      "description": "New quantum codes from homothetic-BCH codes.",
+      "id": "arxiv_2503_13069v1",
+      "q5_triples_all": [
+        [
+          96,
+          68,
+          8
+        ],
+        [
+          96,
+          72,
+          7
+        ],
+        [
+          97,
+          68,
+          8
+        ],
+        [
+          97,
+          72,
+          7
+        ],
+        [
+          98,
+          72,
+          7
+        ],
+        [
+          99,
+          72,
+          7
+        ]
+      ],
+      "q5_triples_count": 6,
+      "q5_triples_le_50": [],
+      "reference": "arXiv:2503.13069v1",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "2026-06-20",
+      "description": "Hulls and sums of separable constacyclic codes over F_q x (F_q+vF_q).",
+      "id": "arxiv_2606_22069v1",
+      "q5_triples_all": [
+        [
+          86,
+          70,
+          3
+        ],
+        [
+          87,
+          73,
+          3
+        ],
+        [
+          98,
+          78,
+          3
+        ],
+        [
+          98,
+          80,
+          3
+        ],
+        [
+          99,
+          83,
+          3
+        ],
+        [
+          99,
+          85,
+          3
+        ],
+        [
+          144,
+          134,
+          3
+        ],
+        [
+          145,
+          123,
+          3
+        ],
+        [
+          145,
+          129,
+          4
+        ],
+        [
+          145,
+          135,
+          3
+        ],
+        [
+          160,
+          134,
+          4
+        ],
+        [
+          160,
+          140,
+          4
+        ],
+        [
+          193,
+          175,
+          3
+        ],
+        [
+          193,
+          179,
+          3
+        ],
+        [
+          205,
+          187,
+          3
+        ],
+        [
+          205,
+          191,
+          3
+        ]
+      ],
+      "q5_triples_count": 16,
+      "q5_triples_le_50": [],
+      "reference": "arXiv:2606.22069v1",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "v2 2024-11-10",
+      "description": "A new class of self-orthogonal linear codes and their applications.",
+      "id": "arxiv_2311_18432v2",
+      "q5_triples_all": [
+        [
+          144,
+          134,
+          3
+        ],
+        [
+          145,
+          139,
+          3
+        ],
+        [
+          3225,
+          3221,
+          3
+        ],
+        [
+          16225,
+          16219,
+          3
+        ]
+      ],
+      "q5_triples_count": 4,
+      "q5_triples_le_50": [],
+      "reference": "arXiv:2311.18432v2",
+      "venue": "arXiv"
+    },
+    {
+      "beats_live_codetables_le_50": [],
+      "date": "2026-11-24",
+      "description": "Schur saturation and the Clifford ceiling in qudit CSS codes.",
+      "id": "arxiv_2611_31953v1",
+      "q5_triples_all": [
+        [
+          58,
+          16,
+          3
+        ],
+        [
+          64,
+          56,
+          3
+        ]
+      ],
+      "q5_triples_count": 2,
+      "q5_triples_le_50": [],
+      "reference": "arXiv:2611.31953v1",
+      "venue": "arXiv"
+    }
+  ]
+}
