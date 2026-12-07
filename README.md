@@ -6,7 +6,7 @@ Consolidated collection of exact-certified quantum stabilizer codes `[[n, k, d]]
 
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
-| [`q2/`](./q2) | 18 | yes | `b429164efa` | Seven dual-engine certified binary (q=2) stabilizer code records improving codetables.de (offline verifiable) |
+| [`q2/`](./q2) | 31 | yes | `3f802141b1` | Fourteen dual-engine certified binary (q=2) stabilizer code records (Phases 7–8, n <= 119, r <= 30) improving codetables.de (offline verifiable) |
 | [`q3/`](./q3) | 15 | yes | `81098bb141` | Dual-engine exact-certified ternary (q=3) quantum stabilizer code records improving codetables.de |
 | [`q4/`](./q4) | 17 | yes | `941ed349f4` | Nine dual-engine certified ququart (q=4, GF(16)/GF(4)) quantum stabilizer code records (including exact-optimal [[31,21,5]]_4) improving codetables.de lower bounds |
 | [`q5/`](./q5) | 17 | yes | `f5f1e424f0` | Nine dual-engine certified pure quinary (q=5, GF(25)) quantum stabilizer code records (5 exact-optimal) improving codetables.de lower bounds |
