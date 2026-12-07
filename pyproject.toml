@@ -1,0 +1,14 @@
+[project]
+name = "ququart-stabilizer-codetables-records"
+version = "1.0.0"
+description = "Dual-engine certified ququart (q=4, GF(16)/GF(4)) quantum stabilizer code records improving codetables.de lower bounds"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

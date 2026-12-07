@@ -1,0 +1,2203 @@
+{
+  "alphabet_size": 4,
+  "codetables_pin_sha256": "1c3a5791acd7bd0c0217d637550ef900652f6f90bbbfa62cc87e5fb0ae441622",
+  "excluded_cells_above_codetables": {
+    "11,2": {
+      "codetables_d_lower": 4,
+      "k": 2,
+      "n": 11,
+      "prior_art_closed_d_lower": 5
+    },
+    "11,3": {
+      "codetables_d_lower": 4,
+      "k": 3,
+      "n": 11,
+      "prior_art_closed_d_lower": 5
+    },
+    "12,3": {
+      "codetables_d_lower": 4,
+      "k": 3,
+      "n": 12,
+      "prior_art_closed_d_lower": 5
+    },
+    "16,4": {
+      "codetables_d_lower": 5,
+      "k": 4,
+      "n": 16,
+      "prior_art_closed_d_lower": 6
+    },
+    "18,6": {
+      "codetables_d_lower": 5,
+      "k": 6,
+      "n": 18,
+      "prior_art_closed_d_lower": 6
+    },
+    "19,6": {
+      "codetables_d_lower": 5,
+      "k": 6,
+      "n": 19,
+      "prior_art_closed_d_lower": 6
+    },
+    "19,7": {
+      "codetables_d_lower": 5,
+      "k": 7,
+      "n": 19,
+      "prior_art_closed_d_lower": 6
+    },
+    "20,10": {
+      "codetables_d_lower": 4,
+      "k": 10,
+      "n": 20,
+      "prior_art_closed_d_lower": 5
+    },
+    "20,7": {
+      "codetables_d_lower": 5,
+      "k": 7,
+      "n": 20,
+      "prior_art_closed_d_lower": 6
+    },
+    "21,14": {
+      "codetables_d_lower": 3,
+      "k": 14,
+      "n": 21,
+      "prior_art_closed_d_lower": 4
+    },
+    "23,13": {
+      "codetables_d_lower": 4,
+      "k": 13,
+      "n": 23,
+      "prior_art_closed_d_lower": 5
+    },
+    "24,14": {
+      "codetables_d_lower": 4,
+      "k": 14,
+      "n": 24,
+      "prior_art_closed_d_lower": 5
+    },
+    "24,8": {
+      "codetables_d_lower": 6,
+      "k": 8,
+      "n": 24,
+      "prior_art_closed_d_lower": 7
+    },
+    "25,11": {
+      "codetables_d_lower": 5,
+      "k": 11,
+      "n": 25,
+      "prior_art_closed_d_lower": 6
+    },
+    "25,14": {
+      "codetables_d_lower": 4,
+      "k": 14,
+      "n": 25,
+      "prior_art_closed_d_lower": 5
+    },
+    "25,15": {
+      "codetables_d_lower": 4,
+      "k": 15,
+      "n": 25,
+      "prior_art_closed_d_lower": 5
+    },
+    "25,8": {
+      "codetables_d_lower": 6,
+      "k": 8,
+      "n": 25,
+      "prior_art_closed_d_lower": 7
+    },
+    "25,9": {
+      "codetables_d_lower": 6,
+      "k": 9,
+      "n": 25,
+      "prior_art_closed_d_lower": 7
+    },
+    "26,16": {
+      "codetables_d_lower": 4,
+      "k": 16,
+      "n": 26,
+      "prior_art_closed_d_lower": 5
+    },
+    "26,9": {
+      "codetables_d_lower": 6,
+      "k": 9,
+      "n": 26,
+      "prior_art_closed_d_lower": 7
+    },
+    "27,16": {
+      "codetables_d_lower": 4,
+      "k": 16,
+      "n": 27,
+      "prior_art_closed_d_lower": 5
+    },
+    "27,17": {
+      "codetables_d_lower": 4,
+      "k": 17,
+      "n": 27,
+      "prior_art_closed_d_lower": 5
+    },
+    "28,18": {
+      "codetables_d_lower": 4,
+      "k": 18,
+      "n": 28,
+      "prior_art_closed_d_lower": 5
+    },
+    "29,18": {
+      "codetables_d_lower": 4,
+      "k": 18,
+      "n": 29,
+      "prior_art_closed_d_lower": 5
+    },
+    "29,19": {
+      "codetables_d_lower": 4,
+      "k": 19,
+      "n": 29,
+      "prior_art_closed_d_lower": 5
+    },
+    "37,13": {
+      "codetables_d_lower": 8,
+      "k": 13,
+      "n": 37,
+      "prior_art_closed_d_lower": 9
+    },
+    "38,13": {
+      "codetables_d_lower": 8,
+      "k": 13,
+      "n": 38,
+      "prior_art_closed_d_lower": 9
+    },
+    "45,0": {
+      "codetables_d_lower": 15,
+      "k": 0,
+      "n": 45,
+      "prior_art_closed_d_lower": 16
+    },
+    "45,26": {
+      "codetables_d_lower": 6,
+      "k": 26,
+      "n": 45,
+      "prior_art_closed_d_lower": 7
+    },
+    "45,27": {
+      "codetables_d_lower": 6,
+      "k": 27,
+      "n": 45,
+      "prior_art_closed_d_lower": 7
+    },
+    "46,27": {
+      "codetables_d_lower": 6,
+      "k": 27,
+      "n": 46,
+      "prior_art_closed_d_lower": 7
+    },
+    "47,0": {
+      "codetables_d_lower": 15,
+      "k": 0,
+      "n": 47,
+      "prior_art_closed_d_lower": 16
+    }
+  },
+  "excluded_cells_above_codetables_count": 32,
+  "pin_date": "2026-12-04",
+  "propagation_rules_applied": [
+    "[[n,k,d]]_4 -> [[n+1,k,d]]_4 (lengthening)",
+    "[[n,k,d]]_4 -> [[n,k-1,d]]_4 (subcode, k >= 1)",
+    "[[n,k,d]]_4 -> [[n-1,k+1,d-1]]_4 (pure shortening, conservatively applied to all prior-art triples)"
+  ],
+  "schema_version": 1,
+  "sources": [
+    {
+      "all_triples_q4": [
+        [
+          11,
+          2,
+          5
+        ],
+        [
+          11,
+          3,
+          5
+        ],
+        [
+          12,
+          3,
+          5
+        ],
+        [
+          18,
+          6,
+          6
+        ],
+        [
+          19,
+          6,
+          6
+        ],
+        [
+          19,
+          7,
+          6
+        ],
+        [
+          20,
+          7,
+          6
+        ],
+        [
+          20,
+          10,
+          5
+        ],
+        [
+          21,
+          14,
+          4
+        ],
+        [
+          23,
+          13,
+          5
+        ],
+        [
+          24,
+          8,
+          7
+        ],
+        [
+          24,
+          14,
+          5
+        ],
+        [
+          25,
+          8,
+          7
+        ],
+        [
+          25,
+          9,
+          7
+        ],
+        [
+          25,
+          14,
+          5
+        ],
+        [
+          25,
+          15,
+          5
+        ],
+        [
+          26,
+          9,
+          7
+        ],
+        [
+          26,
+          16,
+          5
+        ],
+        [
+          27,
+          16,
+          5
+        ],
+        [
+          27,
+          17,
+          5
+        ],
+        [
+          28,
+          18,
+          5
+        ],
+        [
+          29,
+          18,
+          5
+        ],
+        [
+          29,
+          19,
+          5
+        ],
+        [
+          37,
+          13,
+          9
+        ],
+        [
+          38,
+          13,
+          9
+        ],
+        [
+          45,
+          26,
+          7
+        ],
+        [
+          45,
+          27,
+          7
+        ],
+        [
+          46,
+          27,
+          7
+        ],
+        [
+          54,
+          41,
+          5
+        ],
+        [
+          54,
+          42,
+          5
+        ],
+        [
+          55,
+          35,
+          7
+        ],
+        [
+          56,
+          28,
+          9
+        ],
+        [
+          56,
+          35,
+          7
+        ],
+        [
+          56,
+          39,
+          6
+        ],
+        [
+          56,
+          40,
+          6
+        ],
+        [
+          57,
+          28,
+          9
+        ],
+        [
+          57,
+          29,
+          9
+        ],
+        [
+          57,
+          32,
+          8
+        ],
+        [
+          57,
+          36,
+          7
+        ],
+        [
+          57,
+          40,
+          6
+        ],
+        [
+          57,
+          41,
+          6
+        ],
+        [
+          57,
+          45,
+          5
+        ],
+        [
+          58,
+          37,
+          7
+        ],
+        [
+          58,
+          45,
+          5
+        ],
+        [
+          70,
+          49,
+          7
+        ],
+        [
+          70,
+          50,
+          7
+        ],
+        [
+          71,
+          50,
+          7
+        ],
+        [
+          71,
+          51,
+          7
+        ],
+        [
+          72,
+          47,
+          8
+        ],
+        [
+          72,
+          48,
+          8
+        ],
+        [
+          72,
+          51,
+          7
+        ],
+        [
+          73,
+          48,
+          8
+        ]
+      ],
+      "authors": "K. Hashimoto",
+      "certificate_files_q4_count": 29,
+      "commit_sha": "bb3d3e13307e06f13d4043881acb558fd026ddb8",
+      "date": "2026-11-28",
+      "direct_triples_q4": [
+        [
+          11,
+          3,
+          5
+        ],
+        [
+          18,
+          6,
+          6
+        ],
+        [
+          19,
+          7,
+          6
+        ],
+        [
+          20,
+          10,
+          5
+        ],
+        [
+          21,
+          14,
+          4
+        ],
+        [
+          23,
+          13,
+          5
+        ],
+        [
+          24,
+          8,
+          7
+        ],
+        [
+          24,
+          14,
+          5
+        ],
+        [
+          25,
+          9,
+          7
+        ],
+        [
+          25,
+          15,
+          5
+        ],
+        [
+          26,
+          16,
+          5
+        ],
+        [
+          27,
+          17,
+          5
+        ],
+        [
+          28,
+          18,
+          5
+        ],
+        [
+          29,
+          19,
+          5
+        ],
+        [
+          37,
+          13,
+          9
+        ],
+        [
+          45,
+          27,
+          7
+        ],
+        [
+          54,
+          42,
+          5
+        ],
+        [
+          55,
+          35,
+          7
+        ],
+        [
+          56,
+          28,
+          9
+        ],
+        [
+          56,
+          40,
+          6
+        ],
+        [
+          57,
+          29,
+          9
+        ],
+        [
+          57,
+          32,
+          8
+        ],
+        [
+          57,
+          36,
+          7
+        ],
+        [
+          57,
+          41,
+          6
+        ],
+        [
+          57,
+          45,
+          5
+        ],
+        [
+          58,
+          37,
+          7
+        ],
+        [
+          70,
+          50,
+          7
+        ],
+        [
+          71,
+          51,
+          7
+        ],
+        [
+          72,
+          48,
+          8
+        ]
+      ],
+      "id": "hashimoto_qecc_codetables_2026_v1_2_1",
+      "impact_report_sha256": "22270d6ba3e2446f1ee3ced051308a2cc9a064a690b3708fe79c2633a1dbae35",
+      "reference": "ramuza0113-sketch/qecc-codetables-2026 (v1.2.1), Zenodo 10.5281/zenodo.24617669 & 10.5281/zenodo.24624905",
+      "reported_propagated_triples_q4": [
+        [
+          11,
+          2,
+          5
+        ],
+        [
+          11,
+          3,
+          5
+        ],
+        [
+          12,
+          3,
+          5
+        ],
+        [
+          18,
+          6,
+          6
+        ],
+        [
+          19,
+          6,
+          6
+        ],
+        [
+          19,
+          7,
+          6
+        ],
+        [
+          20,
+          7,
+          6
+        ],
+        [
+          20,
+          10,
+          5
+        ],
+        [
+          21,
+          14,
+          4
+        ],
+        [
+          23,
+          13,
+          5
+        ],
+        [
+          24,
+          8,
+          7
+        ],
+        [
+          24,
+          14,
+          5
+        ],
+        [
+          25,
+          8,
+          7
+        ],
+        [
+          25,
+          9,
+          7
+        ],
+        [
+          25,
+          14,
+          5
+        ],
+        [
+          25,
+          15,
+          5
+        ],
+        [
+          26,
+          9,
+          7
+        ],
+        [
+          26,
+          16,
+          5
+        ],
+        [
+          27,
+          16,
+          5
+        ],
+        [
+          27,
+          17,
+          5
+        ],
+        [
+          28,
+          18,
+          5
+        ],
+        [
+          29,
+          18,
+          5
+        ],
+        [
+          29,
+          19,
+          5
+        ],
+        [
+          37,
+          13,
+          9
+        ],
+        [
+          38,
+          13,
+          9
+        ],
+        [
+          45,
+          26,
+          7
+        ],
+        [
+          45,
+          27,
+          7
+        ],
+        [
+          46,
+          27,
+          7
+        ],
+        [
+          54,
+          41,
+          5
+        ],
+        [
+          54,
+          42,
+          5
+        ],
+        [
+          55,
+          35,
+          7
+        ],
+        [
+          56,
+          28,
+          9
+        ],
+        [
+          56,
+          35,
+          7
+        ],
+        [
+          56,
+          39,
+          6
+        ],
+        [
+          56,
+          40,
+          6
+        ],
+        [
+          57,
+          28,
+          9
+        ],
+        [
+          57,
+          29,
+          9
+        ],
+        [
+          57,
+          32,
+          8
+        ],
+        [
+          57,
+          36,
+          7
+        ],
+        [
+          57,
+          40,
+          6
+        ],
+        [
+          57,
+          41,
+          6
+        ],
+        [
+          57,
+          45,
+          5
+        ],
+        [
+          58,
+          37,
+          7
+        ],
+        [
+          58,
+          45,
+          5
+        ],
+        [
+          70,
+          49,
+          7
+        ],
+        [
+          70,
+          50,
+          7
+        ],
+        [
+          71,
+          50,
+          7
+        ],
+        [
+          71,
+          51,
+          7
+        ],
+        [
+          72,
+          47,
+          8
+        ],
+        [
+          72,
+          48,
+          8
+        ],
+        [
+          72,
+          51,
+          7
+        ],
+        [
+          73,
+          48,
+          8
+        ]
+      ],
+      "venue": "GitHub + Zenodo"
+    },
+    {
+      "all_triples_q4": [
+        [
+          16,
+          4,
+          6
+        ],
+        [
+          25,
+          11,
+          6
+        ]
+      ],
+      "authors": "A. Houlberg (Ainders Math Lab)",
+      "commit_sha": "5f0f95226db7a116ec6374b2209e4b05e3e0bf38",
+      "date": "2026-12-02",
+      "direct_triples_q4": [
+        [
+          16,
+          4,
+          6
+        ],
+        [
+          25,
+          11,
+          6
+        ]
+      ],
+      "id": "joangorting_qecc_f16_hermitian_2026",
+      "reference": "joangorting/qecc-f16-hermitian-codes, Zenodo 10.5281/zenodo.24760677",
+      "venue": "GitHub + Zenodo"
+    },
+    {
+      "all_triples_q4": [
+        [
+          9,
+          1,
+          5
+        ],
+        [
+          10,
+          0,
+          6
+        ],
+        [
+          11,
+          2,
+          5
+        ],
+        [
+          11,
+          3,
+          5
+        ],
+        [
+          12,
+          3,
+          5
+        ],
+        [
+          17,
+          9,
+          5
+        ]
+      ],
+      "authors": "Brsanch/certbounds & Zenodo 10.5281/zenodo.24613225",
+      "commit_sha": "657e6e50fd64c9999f87cc70b3659ec115648375",
+      "date": "2026-12-04",
+      "direct_triples_q4": [
+        [
+          9,
+          1,
+          5
+        ],
+        [
+          10,
+          0,
+          6
+        ],
+        [
+          11,
+          2,
+          5
+        ],
+        [
+          11,
+          3,
+          5
+        ],
+        [
+          12,
+          3,
+          5
+        ],
+        [
+          17,
+          9,
+          5
+        ]
+      ],
+      "grid_q4_sha256": "e84566a33f755727983ecf9adaf5c15fc40ee0236edbc0e15407aac78250f5a5",
+      "id": "certbounds_and_zenodo_24613225",
+      "reference": "Brsanch/certbounds (Zenodo 10.5281/zenodo.24740076 / 24740085) & Zenodo 10.5281/zenodo.24613225",
+      "venue": "GitHub + Zenodo"
+    },
+    {
+      "all_triples_q4": [
+        [
+          11,
+          0,
+          6
+        ],
+        [
+          15,
+          3,
+          6
+        ],
+        [
+          21,
+          11,
+          5
+        ],
+        [
+          22,
+          5,
+          7
+        ],
+        [
+          22,
+          10,
+          6
+        ],
+        [
+          23,
+          7,
+          7
+        ],
+        [
+          27,
+          7,
+          8
+        ],
+        [
+          28,
+          8,
+          8
+        ],
+        [
+          29,
+          9,
+          8
+        ],
+        [
+          30,
+          10,
+          8
+        ],
+        [
+          30,
+          20,
+          5
+        ],
+        [
+          31,
+          5,
+          10
+        ],
+        [
+          31,
+          11,
+          8
+        ],
+        [
+          32,
+          6,
+          10
+        ],
+        [
+          32,
+          25,
+          4
+        ],
+        [
+          33,
+          13,
+          8
+        ],
+        [
+          34,
+          6,
+          11
+        ],
+        [
+          34,
+          8,
+          10
+        ],
+        [
+          34,
+          10,
+          9
+        ],
+        [
+          34,
+          14,
+          8
+        ],
+        [
+          35,
+          3,
+          12
+        ],
+        [
+          35,
+          9,
+          10
+        ],
+        [
+          35,
+          11,
+          9
+        ],
+        [
+          36,
+          4,
+          12
+        ],
+        [
+          36,
+          12,
+          9
+        ],
+        [
+          37,
+          7,
+          11
+        ],
+        [
+          38,
+          2,
+          14
+        ],
+        [
+          39,
+          1,
+          14
+        ],
+        [
+          39,
+          19,
+          8
+        ],
+        [
+          42,
+          12,
+          11
+        ],
+        [
+          43,
+          1,
+          15
+        ],
+        [
+          43,
+          15,
+          10
+        ],
+        [
+          43,
+          21,
+          8
+        ],
+        [
+          44,
+          0,
+          16
+        ],
+        [
+          44,
+          2,
+          15
+        ],
+        [
+          44,
+          22,
+          8
+        ],
+        [
+          45,
+          19,
+          9
+        ],
+        [
+          45,
+          23,
+          8
+        ],
+        [
+          46,
+          2,
+          16
+        ],
+        [
+          46,
+          6,
+          14
+        ],
+        [
+          46,
+          12,
+          12
+        ],
+        [
+          46,
+          20,
+          9
+        ],
+        [
+          46,
+          24,
+          8
+        ],
+        [
+          46,
+          26,
+          7
+        ],
+        [
+          47,
+          1,
+          16
+        ],
+        [
+          47,
+          17,
+          10
+        ],
+        [
+          47,
+          21,
+          9
+        ],
+        [
+          47,
+          24,
+          8
+        ],
+        [
+          47,
+          25,
+          8
+        ],
+        [
+          49,
+          11,
+          12
+        ],
+        [
+          51,
+          1,
+          18
+        ],
+        [
+          51,
+          5,
+          17
+        ],
+        [
+          51,
+          9,
+          15
+        ],
+        [
+          51,
+          13,
+          14
+        ],
+        [
+          51,
+          15,
+          13
+        ],
+        [
+          51,
+          17,
+          12
+        ],
+        [
+          51,
+          21,
+          11
+        ],
+        [
+          51,
+          25,
+          10
+        ],
+        [
+          51,
+          27,
+          9
+        ],
+        [
+          51,
+          33,
+          7
+        ],
+        [
+          51,
+          37,
+          6
+        ],
+        [
+          52,
+          12,
+          14
+        ],
+        [
+          52,
+          16,
+          13
+        ],
+        [
+          52,
+          18,
+          12
+        ],
+        [
+          52,
+          20,
+          11
+        ],
+        [
+          52,
+          24,
+          10
+        ],
+        [
+          52,
+          26,
+          9
+        ],
+        [
+          52,
+          30,
+          8
+        ],
+        [
+          52,
+          34,
+          7
+        ],
+        [
+          52,
+          36,
+          6
+        ],
+        [
+          53,
+          21,
+          11
+        ],
+        [
+          53,
+          25,
+          10
+        ],
+        [
+          55,
+          27,
+          9
+        ],
+        [
+          55,
+          31,
+          8
+        ],
+        [
+          56,
+          22,
+          11
+        ],
+        [
+          57,
+          39,
+          6
+        ],
+        [
+          58,
+          42,
+          6
+        ],
+        [
+          59,
+          27,
+          10
+        ],
+        [
+          59,
+          37,
+          7
+        ],
+        [
+          68,
+          48,
+          7
+        ],
+        [
+          70,
+          36,
+          11
+        ],
+        [
+          70,
+          52,
+          6
+        ],
+        [
+          73,
+          43,
+          9
+        ],
+        [
+          77,
+          45,
+          10
+        ],
+        [
+          77,
+          47,
+          9
+        ],
+        [
+          78,
+          46,
+          10
+        ],
+        [
+          90,
+          69,
+          6
+        ],
+        [
+          91,
+          70,
+          6
+        ],
+        [
+          93,
+          72,
+          6
+        ],
+        [
+          95,
+          75,
+          6
+        ],
+        [
+          97,
+          73,
+          8
+        ]
+      ],
+      "date": "2024-09-06",
+      "direct_triples_q4": [
+        [
+          11,
+          0,
+          6
+        ],
+        [
+          15,
+          3,
+          6
+        ],
+        [
+          21,
+          11,
+          5
+        ],
+        [
+          22,
+          5,
+          7
+        ],
+        [
+          22,
+          10,
+          6
+        ],
+        [
+          23,
+          7,
+          7
+        ],
+        [
+          27,
+          7,
+          8
+        ],
+        [
+          28,
+          8,
+          8
+        ],
+        [
+          29,
+          9,
+          8
+        ],
+        [
+          30,
+          10,
+          8
+        ],
+        [
+          30,
+          20,
+          5
+        ],
+        [
+          31,
+          5,
+          10
+        ],
+        [
+          31,
+          11,
+          8
+        ],
+        [
+          32,
+          6,
+          10
+        ],
+        [
+          32,
+          25,
+          4
+        ],
+        [
+          33,
+          13,
+          8
+        ],
+        [
+          34,
+          6,
+          11
+        ],
+        [
+          34,
+          8,
+          10
+        ],
+        [
+          34,
+          10,
+          9
+        ],
+        [
+          34,
+          14,
+          8
+        ],
+        [
+          35,
+          3,
+          12
+        ],
+        [
+          35,
+          9,
+          10
+        ],
+        [
+          35,
+          11,
+          9
+        ],
+        [
+          36,
+          4,
+          12
+        ],
+        [
+          36,
+          12,
+          9
+        ],
+        [
+          37,
+          7,
+          11
+        ],
+        [
+          38,
+          2,
+          14
+        ],
+        [
+          39,
+          1,
+          14
+        ],
+        [
+          39,
+          19,
+          8
+        ],
+        [
+          42,
+          12,
+          11
+        ],
+        [
+          43,
+          1,
+          15
+        ],
+        [
+          43,
+          15,
+          10
+        ],
+        [
+          43,
+          21,
+          8
+        ],
+        [
+          44,
+          0,
+          16
+        ],
+        [
+          44,
+          2,
+          15
+        ],
+        [
+          44,
+          22,
+          8
+        ],
+        [
+          45,
+          19,
+          9
+        ],
+        [
+          45,
+          23,
+          8
+        ],
+        [
+          46,
+          2,
+          16
+        ],
+        [
+          46,
+          6,
+          14
+        ],
+        [
+          46,
+          12,
+          12
+        ],
+        [
+          46,
+          20,
+          9
+        ],
+        [
+          46,
+          24,
+          8
+        ],
+        [
+          46,
+          26,
+          7
+        ],
+        [
+          47,
+          1,
+          16
+        ],
+        [
+          47,
+          17,
+          10
+        ],
+        [
+          47,
+          21,
+          9
+        ],
+        [
+          47,
+          24,
+          8
+        ],
+        [
+          47,
+          25,
+          8
+        ],
+        [
+          49,
+          11,
+          12
+        ],
+        [
+          51,
+          1,
+          18
+        ],
+        [
+          51,
+          5,
+          17
+        ],
+        [
+          51,
+          9,
+          15
+        ],
+        [
+          51,
+          13,
+          14
+        ],
+        [
+          51,
+          15,
+          13
+        ],
+        [
+          51,
+          17,
+          12
+        ],
+        [
+          51,
+          21,
+          11
+        ],
+        [
+          51,
+          25,
+          10
+        ],
+        [
+          51,
+          27,
+          9
+        ],
+        [
+          51,
+          33,
+          7
+        ],
+        [
+          51,
+          37,
+          6
+        ],
+        [
+          52,
+          12,
+          14
+        ],
+        [
+          52,
+          16,
+          13
+        ],
+        [
+          52,
+          18,
+          12
+        ],
+        [
+          52,
+          20,
+          11
+        ],
+        [
+          52,
+          24,
+          10
+        ],
+        [
+          52,
+          26,
+          9
+        ],
+        [
+          52,
+          30,
+          8
+        ],
+        [
+          52,
+          34,
+          7
+        ],
+        [
+          52,
+          36,
+          6
+        ],
+        [
+          53,
+          21,
+          11
+        ],
+        [
+          53,
+          25,
+          10
+        ],
+        [
+          55,
+          27,
+          9
+        ],
+        [
+          55,
+          31,
+          8
+        ],
+        [
+          56,
+          22,
+          11
+        ],
+        [
+          57,
+          39,
+          6
+        ],
+        [
+          58,
+          42,
+          6
+        ],
+        [
+          59,
+          27,
+          10
+        ],
+        [
+          59,
+          37,
+          7
+        ],
+        [
+          68,
+          48,
+          7
+        ],
+        [
+          70,
+          36,
+          11
+        ],
+        [
+          70,
+          52,
+          6
+        ],
+        [
+          73,
+          43,
+          9
+        ],
+        [
+          77,
+          45,
+          10
+        ],
+        [
+          77,
+          47,
+          9
+        ],
+        [
+          78,
+          46,
+          10
+        ],
+        [
+          90,
+          69,
+          6
+        ],
+        [
+          91,
+          70,
+          6
+        ],
+        [
+          93,
+          72,
+          6
+        ],
+        [
+          95,
+          75,
+          6
+        ],
+        [
+          97,
+          73,
+          8
+        ]
+      ],
+      "id": "arxiv_2405_15057v2",
+      "reference": "arXiv:2405.15057v2 (Ezerman, Grassl, Ling, Ozbudak, Ozkaya (IEEE TIT 71(1):499-517, Jan 2025))",
+      "source_archive_sha256": "a2440762f2c03a7089bd2ad36fcc151ebc4fb634312f8f20dfb637222f7a87d7",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2026-11-20",
+      "direct_triples_q4": [],
+      "id": "arxiv_2412_13613v3",
+      "reference": "arXiv:2412.13613v3 (New Nonbinary Quantum Codes from Quasi-Twisted Codes with Scalar and Matrix Twists)",
+      "source_archive_sha256": "b0ab9646d4db8df4db7235d9a9294e12c7c61f5df190b8cbc4646a756c5e2d02",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2026-07-11",
+      "direct_triples_q4": [],
+      "id": "arxiv_2412_13616v3",
+      "reference": "arXiv:2412.13616v3 (Quantum Codes from Group Codes)",
+      "source_archive_sha256": "07fadca9c7c46a01342f0228201c98fe18705da3e4147fcbe2079d31ba00a4e3",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [
+        [
+          12,
+          10,
+          2
+        ]
+      ],
+      "date": "2024-08-28",
+      "direct_triples_q4": [
+        [
+          12,
+          10,
+          2
+        ]
+      ],
+      "id": "arxiv_2408_15558v1",
+      "reference": "arXiv:2408.15558v1 (New quantum codes from constacyclic codes over finite chain rings)",
+      "source_archive_sha256": "6d652b224ac18d2f938399c94b881bf6e6ec3f27ff1f47b8c1665c990bd5a5c7",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2025-08-12",
+      "direct_triples_q4": [],
+      "id": "arxiv_2507_17319v2",
+      "reference": "arXiv:2507.17319v2 (Construction of Self-Orthogonal Quasi-Cyclic Codes and Their Application to QECCs)",
+      "source_archive_sha256": "ba987979ade7c0aa94cbf9336ae22dca97549cb53b2c4faaa7c231dd23236833",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2026-09-06",
+      "direct_triples_q4": [],
+      "id": "arxiv_2512_07354v3",
+      "reference": "arXiv:2512.07354v3 (Dualities of dihedral and generalised quaternion codes and applications to quantum codes)",
+      "source_archive_sha256": "6334ee3c31b2f9e8da4c362ee69085ab1773b454dc4281547d42f48e35cca497",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [
+        [
+          12,
+          2,
+          5
+        ],
+        [
+          14,
+          2,
+          6
+        ],
+        [
+          16,
+          2,
+          6
+        ]
+      ],
+      "date": "2025-12-18",
+      "direct_triples_q4": [
+        [
+          12,
+          2,
+          5
+        ],
+        [
+          14,
+          2,
+          6
+        ],
+        [
+          16,
+          2,
+          6
+        ]
+      ],
+      "id": "arxiv_2512_17128v1",
+      "reference": "arXiv:2512.17128v1 (Hermitian Hulls of Rational Algebraic Geometry Codes and Applications in Quantum Codes)",
+      "source_archive_sha256": "5c434a8c2d5a9f66efedbf2202ba6828390c76f8db95eb5361f0bd58134b252a",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          30,
+          5,
+          10
+        ],
+        [
+          30,
+          6,
+          10
+        ],
+        [
+          31,
+          6,
+          10
+        ],
+        [
+          32,
+          12,
+          8
+        ],
+        [
+          32,
+          14,
+          7
+        ],
+        [
+          32,
+          18,
+          6
+        ],
+        [
+          32,
+          20,
+          5
+        ],
+        [
+          32,
+          24,
+          4
+        ],
+        [
+          48,
+          22,
+          8
+        ],
+        [
+          48,
+          38,
+          4
+        ]
+      ],
+      "comparison_triples_q4": [
+        [
+          30,
+          5,
+          9
+        ],
+        [
+          30,
+          6,
+          9
+        ],
+        [
+          31,
+          6,
+          9
+        ]
+      ],
+      "date": "2026-06-12",
+      "derived_triples_q4": [
+        [
+          30,
+          5,
+          10
+        ],
+        [
+          31,
+          6,
+          10
+        ]
+      ],
+      "direct_triples_q4": [
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          30,
+          6,
+          10
+        ],
+        [
+          32,
+          12,
+          8
+        ],
+        [
+          32,
+          14,
+          7
+        ],
+        [
+          32,
+          18,
+          6
+        ],
+        [
+          32,
+          20,
+          5
+        ],
+        [
+          32,
+          24,
+          4
+        ],
+        [
+          48,
+          22,
+          8
+        ],
+        [
+          48,
+          38,
+          4
+        ]
+      ],
+      "id": "arxiv_2606_14253v1",
+      "reference": "arXiv:2606.14253v1 (Quantum codes and optimal pure quantum (r,delta)-LRCs via the MP construction)",
+      "source_archive_sha256": "073b2b531bbedb5c08ac9d9b64db282178193007c4357325b2cd2a0453f63780",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2026-06-20",
+      "direct_triples_q4": [],
+      "id": "arxiv_2606_22069v1",
+      "reference": "arXiv:2606.22069v1 (Hulls and sums of separable constacyclic codes and new quantum codes)",
+      "source_archive_sha256": "f0b6dac67598760a35f04f011bc4f93590dec5cf88077d402a8fd8b5f05d5a21",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [
+        [
+          42,
+          18,
+          5
+        ],
+        [
+          45,
+          25,
+          6
+        ]
+      ],
+      "date": "2026-10-14",
+      "direct_triples_q4": [
+        [
+          42,
+          18,
+          5
+        ],
+        [
+          45,
+          25,
+          6
+        ]
+      ],
+      "id": "arxiv_2607_12242v3",
+      "reference": "arXiv:2607.12242v3 (Hermitian Hulls of Cyclic Codes and Exact Dual Distances of Extended Linear Codes)",
+      "source_archive_sha256": "86a19f6c1288652e16a552cf33405d5d7a612d5819f22e86b1bf3003f6555638",
+      "venue": "arXiv"
+    },
+    {
+      "all_triples_q4": [],
+      "date": "2026-10-27",
+      "direct_triples_q4": [],
+      "id": "arxiv_2610_36700v1",
+      "reference": "arXiv:2610.36700v1 (Ancestor Lifting of Quasi-Cyclic Additive Codes and Certified Quantum Codes)",
+      "source_archive_sha256": "b30b7b9f2a400cabb7a0437c25e4c855682eb6953598a4b4472b96886c330bb4",
+      "venue": "arXiv"
+    }
+  ],
+  "uninspected_paywalled_disclosure": "This prior-art pin covers live codetables.de (q=16, 1<=n<=50), arXiv 2024-2026 preprints (extracted from .tex sources), Zenodo 2024-05-01..2026-12-04, GitHub repositories (Hashimoto v1.2.1, Ainders Math Lab qecc-f16-hermitian-codes, CertBounds), and IEEE TIT 71(1):499-517 via arXiv:2405.15057v2. Paywalled journal articles without open arXiv/Zenodo versions (e.g., closed-access issues of Designs, Codes and Cryptography, IEEE TIT, Quantum Information Processing, or Journal of Applied Mathematics and Computing) were not inspected."
+}
