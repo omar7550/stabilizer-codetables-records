@@ -1,0 +1,1243 @@
+{
+  "baseline_certificate": {
+    "A_dual": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7560,
+      161595,
+      2275560,
+      14332500
+    ],
+    "B_d_minus_A_d": 15876,
+    "B_prefix": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      15876,
+      780570
+    ],
+    "agreement": true,
+    "d": 5,
+    "engine1_f64": {
+      "elapsed_s": 0.000464,
+      "projective_visited": 266305,
+      "total": 16777216
+    },
+    "engine1_gf8_verbatim": {
+      "elapsed_s": 0.018466,
+      "total": 16777216
+    },
+    "engine2_direct": {
+      "elapsed_s": 0.000447,
+      "k": 2,
+      "logical_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "logicals_le_max_w": 0,
+      "max_w": 4,
+      "n": 10,
+      "r": 4,
+      "rank": 4,
+      "stab_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "pos": [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        "val": [
+          45,
+          1,
+          63,
+          47,
+          59
+        ],
+        "w": 5
+      }
+    },
+    "id": "baseline_10_2_5",
+    "k": 2,
+    "n": 10,
+    "pure": true,
+    "r": 4,
+    "symplectic_verification": {
+      "gf2_symplectic_isotropic": true,
+      "gf2_symplectic_rank": 24,
+      "gf2_symplectic_shape": [
+        24,
+        60
+      ],
+      "gf8_symplectic_isotropic": true,
+      "gf8_symplectic_rank": 8,
+      "gf8_symplectic_shape": [
+        8,
+        20
+      ]
+    },
+    "verbatim_gf8_A_matches_gf64": true
+  },
+  "certificates": [
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "65": 111395088,
+        "66": 151883739,
+        "67": 1548500310,
+        "68": 5042042775,
+        "69": 14084485380,
+        "70": 25318779885,
+        "71": 22462389558
+      },
+      "B_d_minus_A_d": 111395088,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        111395088
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.729994,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 5.108376,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            5,
+            15,
+            36,
+            38,
+            44,
+            53
+          ],
+          "val": [
+            16,
+            33,
+            8,
+            1,
+            22,
+            59
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_71_59_6",
+      "k": 59,
+      "n": 71,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          426
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          142
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "66": 121522212,
+        "67": 152334000,
+        "68": 1628391870,
+        "69": 5166856800,
+        "70": 14265466740,
+        "71": 25273536624,
+        "72": 22111368489
+      },
+      "B_d_minus_A_d": 121522212,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        121522212
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.728045,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 5.251836,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            1,
+            25,
+            40,
+            49,
+            50,
+            61
+          ],
+          "val": [
+            4,
+            1,
+            55,
+            8,
+            56,
+            14
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_72_60_6",
+      "k": 60,
+      "n": 72,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          432
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          144
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "67": 132403698,
+        "68": 151858854,
+        "69": 1711771110,
+        "70": 5290499088,
+        "71": 14443753086,
+        "72": 25223348745,
+        "73": 21765842154
+      },
+      "B_d_minus_A_d": 132403698,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        132403698
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.739286,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 5.3898,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            3,
+            36,
+            42,
+            66,
+            68,
+            72
+          ],
+          "val": [
+            45,
+            1,
+            39,
+            23,
+            1,
+            47
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_73_61_6",
+      "k": 61,
+      "n": 73,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          438
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          146
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "68": 144086166,
+        "69": 150335136,
+        "70": 1798845300,
+        "71": 5412701952,
+        "72": 14619436209,
+        "73": 25168342752,
+        "74": 21425729220
+      },
+      "B_d_minus_A_d": 144086166,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        144086166
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.735237,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 5.662482,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            12,
+            31,
+            32,
+            56,
+            69,
+            71
+          ],
+          "val": [
+            59,
+            31,
+            56,
+            1,
+            55,
+            42
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_74_62_6",
+      "k": 62,
+      "n": 74,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          444
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          148
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "69": 156614913,
+        "70": 147652092,
+        "71": 1889783595,
+        "72": 5533252515,
+        "73": 14792567895,
+        "74": 25108659072,
+        "75": 21090946653
+      },
+      "B_d_minus_A_d": 156614913,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        156614913
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.733769,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 5.996247,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            2,
+            3,
+            15,
+            30,
+            39,
+            55
+          ],
+          "val": [
+            1,
+            41,
+            32,
+            37,
+            50,
+            44
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_75_63_6",
+      "k": 63,
+      "n": 75,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          450
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          150
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "70": 170039016,
+        "71": 143680824,
+        "72": 1984793265,
+        "73": 5651891280,
+        "74": 14963235840,
+        "75": 25044421752,
+        "76": 20761414758
+      },
+      "B_d_minus_A_d": 170039016,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        170039016
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.73676,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.237226,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            7,
+            13,
+            25,
+            30,
+            32,
+            51
+          ],
+          "val": [
+            1,
+            19,
+            16,
+            15,
+            57,
+            8
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_76_64_6",
+      "k": 64,
+      "n": 76,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          456
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          152
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "71": 184408119,
+        "72": 138293631,
+        "73": 2084071185,
+        "74": 5768377020,
+        "75": 15131514825,
+        "76": 24975758052,
+        "77": 20437053903
+      },
+      "B_d_minus_A_d": 184408119,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        184408119
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.736427,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.354631,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            4,
+            7,
+            34,
+            35,
+            59,
+            65
+          ],
+          "val": [
+            50,
+            42,
+            48,
+            1,
+            34,
+            35
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_77_65_6",
+      "k": 65,
+      "n": 77,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          462
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          154
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "72": 199775331,
+        "73": 131346684,
+        "74": 2187846990,
+        "75": 5882429448,
+        "76": 15297509556,
+        "77": 24902781372,
+        "78": 20117787354
+      },
+      "B_d_minus_A_d": 199775331,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        199775331
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.682054,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.566216,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            18,
+            19,
+            35,
+            54,
+            60,
+            72
+          ],
+          "val": [
+            42,
+            45,
+            5,
+            16,
+            1,
+            55
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_78_66_6",
+      "k": 66,
+      "n": 78,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          468
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          156
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "73": 216195147,
+        "74": 122692563,
+        "75": 2296351575,
+        "76": 5993771427,
+        "77": 15461322849,
+        "78": 24825604041,
+        "79": 19803539133
+      },
+      "B_d_minus_A_d": 216195147,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        216195147
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.5811,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.459615,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            5,
+            52,
+            54,
+            57,
+            67,
+            68
+          ],
+          "val": [
+            1,
+            33,
+            3,
+            31,
+            9,
+            6
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_79_67_6",
+      "k": 67,
+      "n": 79,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          474
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          158
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "74": 233724456,
+        "75": 112174272,
+        "76": 2409831900,
+        "77": 6102109440,
+        "78": 15623070120,
+        "79": 24744331584,
+        "80": 19494234963
+      },
+      "B_d_minus_A_d": 233724456,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        233724456
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.722633,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.763264,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            37,
+            41,
+            42,
+            55,
+            73,
+            74
+          ],
+          "val": [
+            26,
+            33,
+            19,
+            39,
+            53,
+            1
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_80_68_6",
+      "k": 68,
+      "n": 80,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          480
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          160
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "75": 252422352,
+        "76": 99626436,
+        "77": 2528547840,
+        "78": 6207138000,
+        "79": 15782875920,
+        "80": 24659064171,
+        "81": 19189802016
+      },
+      "B_d_minus_A_d": 252422352,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        252422352
+      ],
+      "codetables_before": [
+        5,
+        6
+      ],
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 6,
+        "elapsed_s": 1.719719,
+        "projective_visited": 1090785345,
+        "total": 68719476736
+      },
+      "engine2_direct": {
+        "elapsed_s": 6.976652,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 5,
+        "rank": 6,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            8,
+            25,
+            39,
+            42,
+            63,
+            71
+          ],
+          "val": [
+            50,
+            15,
+            33,
+            1,
+            45,
+            42
+          ],
+          "w": 6
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_81_69_6",
+      "k": 69,
+      "n": 81,
+      "pure": true,
+      "r": 6,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 36,
+        "gf2_symplectic_shape": [
+          36,
+          486
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 12,
+        "gf8_symplectic_shape": [
+          12,
+          162
+        ]
+      }
+    },
+    {
+      "A_dual_nonzero": {
+        "0": 1,
+        "76": 19927908,
+        "77": 5176080,
+        "78": 129402000,
+        "79": 230801760,
+        "80": 388801035,
+        "81": 299633040
+      },
+      "B_d_minus_A_d": 19927908,
+      "B_prefix": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        19927908
+      ],
+      "codetables_before": [
+        4,
+        5
+      ],
+      "d": 5,
+      "dual_engine_agreement": true,
+      "engine1_macwilliams": {
+        "d_exact": 5,
+        "elapsed_s": 0.028108,
+        "projective_visited": 17043521,
+        "total": 1073741824
+      },
+      "engine2_direct": {
+        "elapsed_s": 0.060426,
+        "logical_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "logicals_le_max_w": 0,
+        "max_w": 4,
+        "rank": 5,
+        "stab_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "witness": {
+          "pos": [
+            23,
+            25,
+            49,
+            58,
+            80
+          ],
+          "val": [
+            46,
+            39,
+            12,
+            39,
+            1
+          ],
+          "w": 5
+        }
+      },
+      "exact_optimal": true,
+      "id": "q8_81_71_5",
+      "k": 71,
+      "n": 81,
+      "pure": true,
+      "r": 5,
+      "symplectic_verification": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 30,
+        "gf2_symplectic_shape": [
+          30,
+          486
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 10,
+        "gf8_symplectic_shape": [
+          10,
+          162
+        ]
+      }
+    }
+  ],
+  "codetables_pin_sha256": "275747c96426b855aca82c9fd3c4c8b032137bfc539f83b429ec21bc59b00a43",
+  "compiler_flags": [
+    "-std=c11",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DNDEBUG",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=undefined",
+    "-pthread"
+  ],
+  "engine1_sha256": "dabf16f3a67310434c7a3aa33eb7624c307b0972b8b231bbc8f6ff2979e77699",
+  "engine1_source": "scripts/codetables_q8_macwilliams.c",
+  "engine2_sha256": "9fe0fb84ba93b2b126bbb8b5903bb30085d3aa05f92cfcb81a3d6e305539ef92",
+  "engine2_source": "scripts/codetables_q8_direct.c",
+  "field": "GF(64) = GF(2)[u]/(u^6 + u^4 + u^3 + u + 1)",
+  "mutual_independence_verified": true,
+  "negative_controls": {
+    "dropped_row_B_d_minus_A_d": 63,
+    "dropped_row_baseline_dual_engine_agreement": true,
+    "dropped_row_params": [
+      10,
+      4,
+      1
+    ],
+    "dropped_row_total": 262144,
+    "tamper_engine1_exit_code": 2,
+    "tamper_engine2_exit_code": 2,
+    "tamper_single_entry_rejected_python_and_both_engines": true
+  },
+  "prior_art_direct_and_propagation_overlaps": 0,
+  "prior_art_pin_sha256": "4ac830b1095ac9473a4ce383ac127385ad9952924a80f6534dde510b13d79f5d",
+  "q": 8,
+  "schema_version": 1
+}
