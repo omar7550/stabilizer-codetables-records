@@ -1,0 +1,25 @@
+# Stabilizer Code Records (`codetables.de`, q = 2, 3, 4, 5, 7, 8)
+
+Consolidated collection of exact-certified quantum stabilizer codes `[[n, k, d]]_q` across all six finite-field alphabets (`q ∈ {2, 3, 4, 5, 7, 8}`) improving pinned `codetables.de` lower bounds. Each subdirectory preserves its full original Git history, `CHECKSUMS.sha256`, prior-art exclusion pins, and standalone `./verify.sh`.
+
+**Total imported modules:** `6` · **License:** MIT · **Verification:** enter any directory and run `./verify.sh` (and `sha256sum -c --strict CHECKSUMS.sha256` where included).
+
+| Folder | Files | `verify.sh` | Source Commit | Summary |
+| :--- | ---: | :---: | :--- | :--- |
+| [`q2/`](./q2) | 18 | yes | `b429164efa` | Seven dual-engine certified binary (q=2) stabilizer code records improving codetables.de (offline verifiable) |
+| [`q3/`](./q3) | 15 | yes | `81098bb141` | Dual-engine exact-certified ternary (q=3) quantum stabilizer code records improving codetables.de |
+| [`q4/`](./q4) | 17 | yes | `941ed349f4` | Nine dual-engine certified ququart (q=4, GF(16)/GF(4)) quantum stabilizer code records (including exact-optimal [[31,21,5]]_4) improving codetables.de lower bounds |
+| [`q5/`](./q5) | 17 | yes | `f5f1e424f0` | Nine dual-engine certified pure quinary (q=5, GF(25)) quantum stabilizer code records (5 exact-optimal) improving codetables.de lower bounds |
+| [`q7/`](./q7) | 17 | yes | `c4f66e143e` | 8 dual-engine strict-UBSan C11 certified septenary (q=7, GF(49)/GF(7)) quantum stabilizer code records vs. codetables.de (7 exact-optimal) |
+| [`q8/`](./q8) | 18 | yes | `77691ab748` | 12 exact-optimal pure GF(64)-linear octonary (q=8) quantum stabilizer code records vs. codetables.de with dual strict-UBSan C11 certification |
+
+## Quick Integrity Check
+
+```bash
+# Verify SHA-256 checksums across every module containing CHECKSUMS.sha256
+for f in */CHECKSUMS.sha256; do (cd "$(dirname "$f")" && sha256sum -c --strict CHECKSUMS.sha256 >/dev/null && echo "OK: $(dirname "$f")") || exit 1; done
+```
+
+## License
+
+MIT — see [`LICENSE`](./LICENSE) and each module's directory.
