@@ -31,4 +31,4 @@ Requires Python 3.12+, `pytest`, and `gcc` with pthreads/UBSan:
 ./verify.sh
 ```
 
-See [docs/codetables_q2_phase7_note.md](docs/codetables_q2_phase7_note.md) for the complete mathematical report, explicit stabilizer generators, witnesses, and provenance digests.
+See [docs/codetables_q2_phase7_note.pdf](docs/codetables_q2_phase7_note.pdf) for the complete mathematical report, explicit stabilizer generators, witnesses, and provenance digests.

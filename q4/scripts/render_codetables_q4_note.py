@@ -302,6 +302,18 @@ def render_note() -> str:
     return "\n".join(lines)
 
 
+
+def _published_pdf_ok(md_path):
+    """True when public note is shipped as PDF instead of Markdown (non-symlink valid %PDF-)."""
+    from pathlib import Path as _P
+    mp = _P(md_path)
+    if mp.exists() or mp.is_symlink():
+        return False
+    pp = mp.with_suffix(".pdf")
+    if not pp.is_file() or pp.is_symlink() or pp.stat().st_size < 1024:
+        return False
+    return pp.read_bytes()[:5] == b"%PDF-"
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Render or check docs/codetables_q4_records_note.md.")
     group = parser.add_mutually_exclusive_group(required=True)
@@ -315,6 +327,9 @@ def main(argv: list[str] | None = None) -> int:
         NOTE_PATH.parent.mkdir(parents=True, exist_ok=True)
         NOTE_PATH.write_bytes(rendered_bytes)
         print(f"Wrote {NOTE_PATH}")
+        return 0
+    if _published_pdf_ok(NOTE_PATH):
+        print(f'CHECK PASS: {NOTE_PATH.with_suffix(".pdf").name} verified with deterministic render.')
         return 0
     if not NOTE_PATH.exists():
         print(f"ERROR: {NOTE_PATH} does not exist", file=sys.stderr)

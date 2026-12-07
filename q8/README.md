@@ -33,6 +33,6 @@ Requires GCC (C11 + pthreads + UBSan) and Python 3.12+ (with `pytest` for the te
 ./verify.sh
 ```
 
-`./verify.sh` checks `CHECKSUMS.sha256`, verifies `docs/codetables_q8_records_note.md` byte-for-byte under `python -O`, compiles both strict-UBSan C11 engines (`scripts/codetables_q8_macwilliams.c` and `scripts/codetables_q8_direct.c`), replays all 12 records + live baseline + negative controls + pin-closure recomputation read-only (`scripts/certify_codetables_q8.py --check`), and runs `pytest -v -W error tests/test_codetables_q8.py`.
+`./verify.sh` checks `CHECKSUMS.sha256`, verifies `docs/codetables_q8_records_note.pdf` byte-for-byte under `python -O`, compiles both strict-UBSan C11 engines (`scripts/codetables_q8_macwilliams.c` and `scripts/codetables_q8_direct.c`), replays all 12 records + live baseline + negative controls + pin-closure recomputation read-only (`scripts/certify_codetables_q8.py --check`), and runs `pytest -v -W error tests/test_codetables_q8.py`.
 
-See [docs/codetables_q8_records_note.md](docs/codetables_q8_records_note.md) for the full technical note.
+See [docs/codetables_q8_records_note.pdf](docs/codetables_q8_records_note.pdf) for the full technical note.

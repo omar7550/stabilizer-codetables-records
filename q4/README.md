@@ -27,7 +27,7 @@ Every baseline and record is verified offline by two mathematically independent 
 
 ## Prior-Art Scope
 
-All 9 records have zero direct or propagation-implied overlap against the machine-pinned post-May-2024 open-access literature and repository catalog in `data/codetables_q4/prior_art_pin.json` (14 pinned sources, 32 excluded `n <= 50` cells across Hashimoto `v1.2.1`, Ainders Math Lab `qecc-f16-hermitian-codes`, CertBounds, and 11 arXiv 2024–2026 `.tex` sources). Paywalled journal parameter tables without open arXiv/Zenodo/GitHub mirrors were not inspected. See `docs/codetables_q4_records_note.md` for full details.
+All 9 records have zero direct or propagation-implied overlap against the machine-pinned post-May-2024 open-access literature and repository catalog in `data/codetables_q4/prior_art_pin.json` (14 pinned sources, 32 excluded `n <= 50` cells across Hashimoto `v1.2.1`, Ainders Math Lab `qecc-f16-hermitian-codes`, CertBounds, and 11 arXiv 2024–2026 `.tex` sources). Paywalled journal parameter tables without open arXiv/Zenodo/GitHub mirrors were not inspected. See `docs/codetables_q4_records_note.pdf` for full details.
 
 ## Quick Verification
 

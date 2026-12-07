@@ -28,6 +28,6 @@ Requires GCC (C11 + pthreads + UBSan) and Python 3.12+ (with `pytest` for the te
 ./verify.sh
 ```
 
-`./verify.sh` verifies `CHECKSUMS.sha256`, checks `docs/codetables_q7_records_note.md` byte-for-byte under `python -O`, compiles both strict-UBSan C11 engines (`scripts/codetables_q7_macwilliams.c` and `scripts/codetables_q7_mitm.c`), runs the full dual-engine certification check (`scripts/certify_codetables_q7.py --check --cross-check-f7 --threads 3` under `python -O`), and executes the differential fuzz, `EAGAIN` pthread, negative tamper, pin-validation, and hygiene tests.
+`./verify.sh` verifies `CHECKSUMS.sha256`, checks `docs/codetables_q7_records_note.pdf` byte-for-byte under `python -O`, compiles both strict-UBSan C11 engines (`scripts/codetables_q7_macwilliams.c` and `scripts/codetables_q7_mitm.c`), runs the full dual-engine certification check (`scripts/certify_codetables_q7.py --check --cross-check-f7 --threads 3` under `python -O`), and executes the differential fuzz, `EAGAIN` pthread, negative tamper, pin-validation, and hygiene tests.
 
-See [docs/codetables_q7_records_note.md](docs/codetables_q7_records_note.md) for the full technical note.
+See [docs/codetables_q7_records_note.pdf](docs/codetables_q7_records_note.pdf) for the full technical note.

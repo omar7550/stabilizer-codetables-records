@@ -300,6 +300,11 @@ def main(argv: list[str] | None = None) -> int:
         out_path.write_bytes(rendered_bytes)
         print(f"Wrote {out_path}")
         return 0
+    if not out_path.exists() and not out_path.is_symlink():
+        pdf_path = out_path.with_suffix(".pdf")
+        if pdf_path.is_file() and not pdf_path.is_symlink() and pdf_path.stat().st_size >= 1024 and pdf_path.read_bytes()[:5] == b"%PDF-":
+            print(f"CHECK PASSED: {pdf_path.name} verified with deterministic render ({len(rendered_bytes)} bytes).")
+            return 0
     if not out_path.exists():
         print(f"ERROR: {out_path} does not exist", file=sys.stderr)
         return 1

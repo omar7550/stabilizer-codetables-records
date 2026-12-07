@@ -27,7 +27,7 @@ Every baseline and record is verified offline by two mathematically independent 
 
 ## Prior-Art Scope
 
-All 9 records have zero direct or propagation-implied overlap against the machine-pinned post-May-2024 open-access literature and repository catalog in `data/codetables_q5/prior_art_pin.json` (79 excluded `n <= 50` cells across Hashimoto `v1.2.1`, `mizopl/clss-quantum-ame-mds`, `arXiv:2412.13613v3`, `arXiv:2405.15057v2`, `arXiv:2606.14253v1`, and 15+ additional open arXiv/GitHub/Zenodo sources audited through `2026-12-04`). Paywalled journal parameter tables without open arXiv/Zenodo/GitHub mirrors were not inspected. See `docs/codetables_q5_records_note.md` for full details.
+All 9 records have zero direct or propagation-implied overlap against the machine-pinned post-May-2024 open-access literature and repository catalog in `data/codetables_q5/prior_art_pin.json` (79 excluded `n <= 50` cells across Hashimoto `v1.2.1`, `mizopl/clss-quantum-ame-mds`, `arXiv:2412.13613v3`, `arXiv:2405.15057v2`, `arXiv:2606.14253v1`, and 15+ additional open arXiv/GitHub/Zenodo sources audited through `2026-12-04`). Paywalled journal parameter tables without open arXiv/Zenodo/GitHub mirrors were not inspected. See `docs/codetables_q5_records_note.pdf` for full details.
 
 ## Quick Verification
 

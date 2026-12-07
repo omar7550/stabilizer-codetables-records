@@ -20,7 +20,7 @@ MAC_SRC = REPO_ROOT / "scripts" / "codetables_q7_macwilliams.c"
 MITM_SRC = REPO_ROOT / "scripts" / "codetables_q7_mitm.c"
 CERT_SCRIPT = REPO_ROOT / "scripts" / "certify_codetables_q7.py"
 NOTE_SCRIPT = REPO_ROOT / "scripts" / "render_codetables_q7_note.py"
-NOTE_PATH = REPO_ROOT / "docs" / "codetables_q7_records_note.md"
+NOTE_PATH = REPO_ROOT / "docs" / "codetables_q7_records_note.pdf"
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import certify_codetables_q7 as cert_mod  # noqa: E402
@@ -550,7 +550,7 @@ def test_deliverables_hygiene() -> None:
     ]
     for path in DELIVERABLE_FILES:
         assert path.exists(), f"Missing deliverable {path}"
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         low = text.lower()
         for pat in banned_paths:
             assert pat not in text, f"Host path leak {pat!r} in {path}"

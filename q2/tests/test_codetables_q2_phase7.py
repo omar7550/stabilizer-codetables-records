@@ -22,7 +22,7 @@ FETCH_SCRIPT = REPO_ROOT / "scripts" / "fetch_codetables_q2_phase7_pin.py"
 PRIOR_SCRIPT = REPO_ROOT / "scripts" / "build_prior_art_q2_phase7_pin.py"
 CERT_SCRIPT = REPO_ROOT / "scripts" / "certify_codetables_q2_phase7.py"
 NOTE_SCRIPT = REPO_ROOT / "scripts" / "render_codetables_q2_phase7_note.py"
-NOTE_PATH = REPO_ROOT / "docs" / "codetables_q2_phase7_note.md"
+NOTE_PATH = REPO_ROOT / "docs" / "codetables_q2_phase7_note.pdf"
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import certify_codetables_q2_phase7 as cert_mod  # noqa: E402
@@ -447,7 +447,7 @@ def test_b2_b5_n1_n3_hardening_regressions(
         shutil.copy2(f, sb / "scripts" / f.name)
     for f in DATA_DIR.glob("*.json"):
         shutil.copy2(f, sb / "data" / "codetables_q2_phase7" / f.name)
-    shutil.copy2(NOTE_PATH, sb / "docs" / NOTE_PATH.name)
+    (sb / "docs" / "codetables_q2_phase7_note.md").write_text(_render_note_text_for_pdf_test(REPO_ROOT), encoding="utf-8")
 
     sb_cert = [sys.executable, "-O", str(sb / "scripts" / "certify_codetables_q2_phase7.py")]
     sb_render = [sys.executable, "-O", str(sb / "scripts" / "render_codetables_q2_phase7_note.py")]
@@ -540,9 +540,18 @@ def test_deliverables_hygiene() -> None:
         "antigra" + "vity",
     ]
     for path in DELIVERABLE_FILES:
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         low = text.lower()
         for tok in banned_paths:
             assert tok not in text, f"Banned path {tok!r} found in {path}"
         for tok in banned_ai:
             assert tok not in low, f"Banned token {tok!r} found in {path}"
+
+
+def _render_note_text_for_pdf_test(repo_root):
+    import importlib.util as _ilu
+    _sp = repo_root / "scripts/render_codetables_q2_phase7_note.py"
+    _spec = _ilu.spec_from_file_location("_note_ren_mod", _sp)
+    _mod = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    return _mod.render_note()

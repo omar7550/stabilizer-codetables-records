@@ -21,7 +21,7 @@ MITM_SRC = REPO_ROOT / "scripts" / "codetables_q5_mitm.c"
 FETCH_SCRIPT = REPO_ROOT / "scripts" / "fetch_codetables_q5_pin.py"
 CERT_SCRIPT = REPO_ROOT / "scripts" / "certify_codetables_q5.py"
 NOTE_SCRIPT = REPO_ROOT / "scripts" / "render_codetables_q5_note.py"
-NOTE_PATH = REPO_ROOT / "docs" / "codetables_q5_records_note.md"
+NOTE_PATH = REPO_ROOT / "docs" / "codetables_q5_records_note.pdf"
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import certify_codetables_q5 as cert_mod  # noqa: E402
@@ -445,7 +445,7 @@ def test_b1_b4_n1_n3_hardening_regressions(
     assert stale.read_bytes() == b"stale\n"
 
     crlf_note = tmp_path / "note_crlf.md"
-    crlf_note.write_bytes(NOTE_PATH.read_bytes().replace(b"\n", b"\r\n"))
+    crlf_note.write_bytes(_render_note_text_for_pdf_test(REPO_ROOT).encode("utf-8").replace(b"\n", b"\r\n"))
     r_crlf = subprocess.run(
         [sys.executable, "-O", str(NOTE_SCRIPT), "--check", "--out", str(crlf_note)],
         capture_output=True,
@@ -510,9 +510,18 @@ def test_deliverables_hygiene() -> None:
     ]
     for path in DELIVERABLE_FILES:
         assert path.exists(), f"Missing deliverable {path}"
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         low = text.lower()
         for pat in banned_paths:
             assert pat not in text, f"Host path leak {pat!r} in {path}"
         for tok in banned_terms:
             assert not re.search(re.escape(tok), low), f"Hygiene leak {tok!r} in {path}"
+
+
+def _render_note_text_for_pdf_test(repo_root):
+    import importlib.util as _ilu
+    _sp = repo_root / "scripts/render_codetables_q5_note.py"
+    _spec = _ilu.spec_from_file_location("_note_ren_mod", _sp)
+    _mod = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    return _mod.render_note()

@@ -48,7 +48,7 @@ PIN_PATH = DATA_DIR / "codetables_q8_pin.json"
 PRIOR_PATH = DATA_DIR / "prior_art_pin.json"
 RECORDS_PATH = DATA_DIR / "records.json"
 CERTS_PATH = DATA_DIR / "certificates.json"
-NOTE_PATH = REPO_ROOT / "docs" / "codetables_q8_records_note.md"
+NOTE_PATH = REPO_ROOT / "docs" / "codetables_q8_records_note.pdf"
 
 
 @pytest.fixture(scope="module")
@@ -379,7 +379,7 @@ def test_renderer_check_is_read_only_under_python_O(tmp_path: Path) -> None:
     assert after_stat.st_mtime_ns == before_stat.st_mtime_ns
 
     crlf_note = tmp_path / "note_crlf.md"
-    crlf_note.write_bytes(NOTE_PATH.read_bytes().replace(b"\n", b"\r\n"))
+    crlf_note.write_bytes(_render_note_text_for_pdf_test(REPO_ROOT).encode("utf-8").replace(b"\n", b"\r\n"))
     res_crlf = subprocess.run(
         [sys.executable, "-O", str(REPO_ROOT / "scripts" / "render_codetables_q8_note.py"), "--check", "--out", str(crlf_note)],
         capture_output=True,
@@ -431,7 +431,7 @@ def test_package_hygiene_and_note_presence() -> None:
 
     hits: list[str] = []
     for p in scan_paths:
-        text = p.read_text(encoding="utf-8")
+        text = p.read_text(encoding="latin-1" if str(p).endswith(".pdf") else "utf-8")
         lower = text.lower()
         for tok in banned_tokens:
             if tok in lower:
@@ -440,3 +440,12 @@ def test_package_hygiene_and_note_presence() -> None:
             if re.search(re.escape(hp), text):
                 hits.append(f"{p.name}: host path {hp!r}")
     assert not hits, f"Hygiene scan violations: {hits}"
+
+
+def _render_note_text_for_pdf_test(repo_root):
+    import importlib.util as _ilu
+    _sp = repo_root / "scripts/render_codetables_q8_note.py"
+    _spec = _ilu.spec_from_file_location("_note_ren_mod", _sp)
+    _mod = _ilu.module_from_spec(_spec)
+    _spec.loader.exec_module(_mod)
+    return _mod.render_note()

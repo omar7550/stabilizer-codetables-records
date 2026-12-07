@@ -4,9 +4,9 @@ Explicit generator matrices, deterministic exact dual-engine certificates, and s
 
 ## Post-May-2024 Attribution & Scope
 
-Because `codetables.de` reports `Last change: 23.05.2024`, every record triple was checked against open post-May-2024 literature across arXiv (2024–2026), IEEE TIT / IJTP, Zenodo, GitHub, and QArena (full source list in [`docs/codetables_q3_records_note.md`](docs/codetables_q3_records_note.md)):
+Because `codetables.de` reports `Last change: 23.05.2024`, every record triple was checked against open post-May-2024 literature across arXiv (2024–2026), IEEE TIT / IJTP, Zenodo, GitHub, and QArena (full source list in [`docs/codetables_q3_records_note.pdf`](docs/codetables_q3_records_note.pdf)):
 
-- **11 records** have no prior claim found in `codetables.de` (`23.05.2024`) or the checked open post-May-2024 sources listed in `docs/codetables_q3_records_note.md`.
+- **11 records** have no prior claim found in `codetables.de` (`23.05.2024`) or the checked open post-May-2024 sources listed in `docs/codetables_q3_records_note.pdf`.
 - **3 parameter triples** beat live `codetables.de` (`23.05.2024`) and match independently published post-May-2024 sources:
   - `[[35, 13, 8]]_3`: Zhang, Li, Xing (*IJTP* 65:84, Mar 9, 2026; DOI `10.1007/s10773-026-06280-x`, Table 2) and `arXiv:2412.13613v3` (Nov 20, 2026, Code O6).
   - `[[42, 22, 7]]_3` and `[[43, 22, 7]]_3`: K. Hashimoto `v1.2.0` (Nov 28, 2026, Zenodo `10.5281/zenodo.24617669`). Note that our `[[42, 22, 7]]_3` is an inequivalent pure code with `B_7 - A_7 = 14,784` vs. `17,224` in Hashimoto `v1.2.0`.
@@ -52,7 +52,7 @@ Requirements: Linux/POSIX shell, `gcc`, `nm`, `sha256sum`, `python3 >= 3.12`, an
 ./verify.sh
 ```
 
-`./verify.sh` verifies `CHECKSUMS`, compiles both strict UBSan C11 engines from scratch, replays all 15 codes byte-for-byte against `data/codetables_q3/certificates.json`, checks deterministic rendering of `docs/codetables_q3_records_note.md`, and runs `pytest -v -W error tests/test_codetables_q3.py` (including negative tamper controls and fail-closed `pthread_create` `EAGAIN` testing).
+`./verify.sh` verifies `CHECKSUMS`, compiles both strict UBSan C11 engines from scratch, replays all 15 codes byte-for-byte against `data/codetables_q3/certificates.json`, checks deterministic rendering of `docs/codetables_q3_records_note.pdf`, and runs `pytest -v -W error tests/test_codetables_q3.py` (including negative tamper controls and fail-closed `pthread_create` `EAGAIN` testing).
 
 ## Repository Layout
 
@@ -62,8 +62,8 @@ Requirements: Linux/POSIX shell, `gcc`, `nm`, `sha256sum`, `python3 >= 3.12`, an
 - `scripts/codetables_q3_macwilliams.c` — Engine 1 (bit-sliced exact stabilizer weight enumerator).
 - `scripts/codetables_q3_mitm.c` — Engine 2 (exact Midpoint-Pivot Syndrome MITM distance certifier).
 - `scripts/certify_codetables_q3.py` — Dual-engine compilation, exact Krawtchouk transform, witness verification, and `--check` runner.
-- `scripts/render_codetables_q3_note.py` — Deterministic renderer/checker for `docs/codetables_q3_records_note.md`.
-- `docs/codetables_q3_records_note.md` — Detailed technical note and full post-May-2024 literature review.
+- `scripts/render_codetables_q3_note.py` — Deterministic renderer/checker for `docs/codetables_q3_records_note.pdf`.
+- `docs/codetables_q3_records_note.pdf` — Detailed technical note and full post-May-2024 literature review.
 - `tests/test_codetables_q3.py` — Offline dual-engine, tamper, fail-closed pthread, renderer, and hygiene test suite.
 - `verify.sh` — Single-command end-to-end verification script.
 - `CHECKSUMS` — Deterministic `LC_ALL=C` SHA-256 manifest of all other tracked files.
