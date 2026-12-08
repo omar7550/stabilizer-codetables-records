@@ -1,0 +1,580 @@
+{
+  "baseline_html_sha256": "020e7ed674def5251272b7998810d8d7ca4668fa6062505603eb737eaed010bc",
+  "certificates": [
+    {
+      "cell_page_html_sha256": "020e7ed674def5251272b7998810d8d7ca4668fa6062505603eb737eaed010bc",
+      "cell_page_url": "https://www.codetables.de/QECC/QECC.php?q=64&n=10&k=2",
+      "codetables_before": [
+        5,
+        5
+      ],
+      "construction_label": "Live codetables.de [[10, 2, 5]]_8 shortened QC over GF(64) (baseline)",
+      "d": 5,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_A_full": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7560,
+        161595,
+        2275560,
+        14332500
+      ],
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 15876,
+      "engine1_logicals_at_d": 15876,
+      "engine1_projective_visited": 266305,
+      "engine1_total_stabilizers": 16777216,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_max_w": 4,
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          1,
+          3,
+          6,
+          8,
+          9
+        ],
+        "val": [
+          45,
+          1,
+          63,
+          47,
+          59
+        ],
+        "w": 5
+      },
+      "exact_optimal": true,
+      "gain": 0,
+      "generator_sha256": "b55609558ace21b37b2937a339e2ab0a7a00095a8f2f8f9eaef90612c450e723",
+      "id": "baseline_10_2_5",
+      "k": 2,
+      "min_stab_wt": 7,
+      "n": 10,
+      "pg4_64_complete": null,
+      "pg4_64_missing": null,
+      "pure": true,
+      "r": 4,
+      "role": "baseline",
+      "symplectic_conversions": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 24,
+        "gf2_symplectic_shape": [
+          24,
+          60
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 8,
+        "gf8_symplectic_shape": [
+          8,
+          20
+        ]
+      },
+      "verbatim_gf8_baseline_match": true
+    },
+    {
+      "cell_page_html_sha256": "5dabfda89a0ff34dab23492f73bcb06740d1cae75b119f085e14d9c3c56d2392",
+      "cell_page_url": "https://www.codetables.de/QECC/QECC.php?q=64&n=82&k=72",
+      "codetables_before": [
+        4,
+        5
+      ],
+      "construction_label": "E_5 (81 pts) + 1 GF(4)-nucleus pt in {c0=c1=0} (complete 82-arc, Hermitian-weighted)",
+      "d": 5,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_A_full": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        266112,
+        19853316,
+        6932520,
+        131067720,
+        233253783,
+        387427572,
+        294940800
+      ],
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 21449988,
+      "engine1_logicals_at_d": 21449988,
+      "engine1_projective_visited": 17043521,
+      "engine1_total_stabilizers": 1073741824,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_max_w": 4,
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          4,
+          44,
+          49,
+          60,
+          80
+        ],
+        "val": [
+          49,
+          1,
+          1,
+          35,
+          36
+        ],
+        "w": 5
+      },
+      "exact_optimal": true,
+      "gain": 1,
+      "generator_sha256": "9676e2caf449489dae26d1c4e399070d471e4b564ade677d00041b5773cf39ea",
+      "id": "rec_82_72_5",
+      "k": 72,
+      "min_stab_wt": 76,
+      "n": 82,
+      "pg4_64_complete": true,
+      "pg4_64_missing": 0,
+      "pure": true,
+      "r": 5,
+      "role": "record",
+      "symplectic_conversions": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 30,
+        "gf2_symplectic_shape": [
+          30,
+          492
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 10,
+        "gf8_symplectic_shape": [
+          10,
+          164
+        ]
+      },
+      "verbatim_gf8_baseline_match": null
+    },
+    {
+      "cell_page_html_sha256": "114192d30068bca7f41096b33411daa7c6474bb6005ef6ecddf0e6b7675335a9",
+      "cell_page_url": "https://www.codetables.de/QECC/QECC.php?q=64&n=83&k=73",
+      "codetables_before": [
+        4,
+        5
+      ],
+      "construction_label": "E_5 \\ {P_inf} (80 pts) + 3 osculating-plane pts in {c0=c1=0} (complete 83-arc, Hermitian-weighted)",
+      "d": 5,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_A_full": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7434,
+        777924,
+        18485460,
+        11413710,
+        129924585,
+        237137040,
+        385659288,
+        290336382
+      ],
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 23309118,
+      "engine1_logicals_at_d": 23309118,
+      "engine1_projective_visited": 17043521,
+      "engine1_total_stabilizers": 1073741824,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_max_w": 4,
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          19,
+          28,
+          36,
+          44,
+          82
+        ],
+        "val": [
+          1,
+          10,
+          35,
+          54,
+          36
+        ],
+        "w": 5
+      },
+      "exact_optimal": true,
+      "gain": 1,
+      "generator_sha256": "9463a8209f58b987a9730ef20f001e347143192dfc604b951327c58e274f43de",
+      "id": "rec_83_73_5",
+      "k": 73,
+      "min_stab_wt": 76,
+      "n": 83,
+      "pg4_64_complete": true,
+      "pg4_64_missing": 0,
+      "pure": true,
+      "r": 5,
+      "role": "record",
+      "symplectic_conversions": {
+        "gf2_symplectic_isotropic": true,
+        "gf2_symplectic_rank": 30,
+        "gf2_symplectic_shape": [
+          30,
+          498
+        ],
+        "gf8_symplectic_isotropic": true,
+        "gf8_symplectic_rank": 10,
+        "gf8_symplectic_shape": [
+          10,
+          166
+        ]
+      },
+      "verbatim_gf8_baseline_match": null
+    }
+  ],
+  "codetables_pin_html_sha256": "532cb98d51749fa57337356a19b655fed6a2ee4c054d1b0cdae4c6987bbc3462",
+  "codetables_pin_json_sha256": "2802e1368fa5321e6c021b0d3af5082011d86afa48c79565c03acbef4d280cd1",
+  "codetables_table_url": "https://www.codetables.de/QECC/Tables_color.php?q=64&n0=1&n1=100&k0=0&k1=100",
+  "compiler_flags": [
+    "-std=c11",
+    "-pedantic-errors",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DNDEBUG",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=all",
+    "-pthread"
+  ],
+  "cutoff_date": "2026-12-08",
+  "engine_sources": {
+    "scripts/codetables_q8_phase2_direct.c": "71ff55673ac70dce5d46f19d99653702793fae1df5abedb0698323baaa9982a8",
+    "scripts/codetables_q8_phase2_macwilliams.c": "005455ead5c8385a8a1f32a44c3824929f3188350589ea2f71460d70a84698e2"
+  },
+  "expected_baseline_count": 1,
+  "expected_record_count": 2,
+  "field": "GF(64)",
+  "mutual_independence_verified": true,
+  "n_max": 100,
+  "pg4_64_coverage": {
+    "e5_complete": false,
+    "e5_missing": 6,
+    "e5_n": 81,
+    "e5_uncovered_points_c4_norm": [
+      [
+        0,
+        0,
+        1,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        15,
+        1
+      ],
+      [
+        0,
+        0,
+        14,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        14,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        15,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        15,
+        15,
+        1
+      ]
+    ],
+    "e5_uncovered_points_lead_norm": [
+      [
+        0,
+        0,
+        1,
+        1,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        15
+      ],
+      [
+        0,
+        0,
+        1,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        14,
+        14
+      ],
+      [
+        0,
+        0,
+        1,
+        15,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        15,
+        15
+      ]
+    ],
+    "projective_points": 17043521
+  },
+  "prior_art_pin_sha256": "a21bef431f513c69b23d9250429f36e915349f88a7440904530647de99c4d066",
+  "prior_art_source_count": 8,
+  "prior_art_standard_cells": 1090,
+  "prior_art_ultra_conservative_cells": 1616,
+  "q": 8,
+  "records_json_sha256": "0a35440d7119c050ec06413768fdca0353e48dc810931c24f2686d3839bb79e1",
+  "schema_version": 1,
+  "tamper_controls": {
+    "dropped_row_baseline_d": 3,
+    "dropped_row_baseline_k": 4,
+    "dropped_row_baseline_n": 10,
+    "dropped_row_dual_engine_match": true,
+    "non_hermitian_tamper_rejected_engine1": true,
+    "non_hermitian_tamper_rejected_engine2": true,
+    "non_hermitian_tamper_rejected_python": true
+  },
+  "zero_prior_art_overlap_verified": true
+}
