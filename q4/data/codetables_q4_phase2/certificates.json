@@ -1,0 +1,2723 @@
+{
+  "baseline_html_sha256": "f4f7f2a23bdb0613af60382654529d426a855392b1f18f59fca0d8a5e9fee536",
+  "certificates": [
+    {
+      "codetables_before": [
+        4,
+        5
+      ],
+      "codetables_gain": 0,
+      "d": 4,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 156,
+      "engine1_logicals_at_d": 156,
+      "engine1_total_stabilizers": 65536,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "w": 4,
+        "x": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "z": [
+          3,
+          1,
+          0,
+          2
+        ]
+      },
+      "exact_optimal": false,
+      "generator_sha256": "4733aa199dbb6a6e4892168d1b612df6ef0795b9ab9d584cbb4141257fb9105b",
+      "gf2_symplectic_rank": 16,
+      "id": "baseline_10_2_4",
+      "k": 2,
+      "min_stab_wt": 5,
+      "mode": "gf4",
+      "n": 10,
+      "pure": true,
+      "r": null,
+      "role": "baseline",
+      "s4": 8
+    },
+    {
+      "codetables_before": [
+        2,
+        3
+      ],
+      "codetables_gain": 1,
+      "d": 3,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0
+      ],
+      "engine1_B_d": 148320,
+      "engine1_logicals_at_d": 148320,
+      "engine1_total_stabilizers": 1024,
+      "engine2_logical_counts_below_d": [
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          1,
+          8
+        ],
+        "w": 3,
+        "x": [
+          1,
+          1,
+          2
+        ],
+        "z": [
+          2,
+          0,
+          2
+        ]
+      },
+      "exact_optimal": true,
+      "generator_sha256": "60662ad2c033e40501df02cb5bddee6f0b40b4c04d6398f2534757cdacc13ad9",
+      "gf2_symplectic_rank": 10,
+      "id": "rec_65_60_3",
+      "k": 60,
+      "min_stab_wt": 60,
+      "mode": "gf4",
+      "n": 65,
+      "pure": true,
+      "r": null,
+      "role": "record",
+      "s4": 5
+    },
+    {
+      "codetables_before": [
+        4,
+        5
+      ],
+      "codetables_gain": 1,
+      "d": 5,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1554192,
+      "engine1_logicals_at_d": 1554192,
+      "engine1_total_stabilizers": 4194304,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          1,
+          2,
+          5,
+          24
+        ],
+        "w": 5,
+        "x": [
+          2,
+          3,
+          1,
+          0,
+          0
+        ],
+        "z": [
+          3,
+          3,
+          0,
+          3,
+          3
+        ]
+      },
+      "exact_optimal": true,
+      "generator_sha256": "a5320acc5c6bea3b2e7cab88eabb871b21261b7735b25a8fd6cf41acb1af1b62",
+      "gf2_symplectic_rank": 22,
+      "id": "rec_65_54_5",
+      "k": 54,
+      "min_stab_wt": 54,
+      "mode": "gf4",
+      "n": 65,
+      "pure": true,
+      "r": null,
+      "role": "record",
+      "s4": 11
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 459810,
+      "engine1_logicals_at_d": 459810,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          1,
+          9,
+          10,
+          33,
+          34,
+          61
+        ],
+        "val": [
+          9,
+          13,
+          12,
+          7,
+          9,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "00287acd7fcc8aee27afbde46dc9ee29db6e286bbb856c530fadaae042a91536",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_67_51_6",
+      "k": 51,
+      "min_stab_wt": 46,
+      "mode": "f16",
+      "n": 67,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 554160,
+      "engine1_logicals_at_d": 554160,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          29,
+          31,
+          34,
+          35,
+          47
+        ],
+        "val": [
+          15,
+          10,
+          11,
+          11,
+          10,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "ef0025207c9c1ab44a76fd842ca9f03282514df6f9937b0d88afbc3bdc987dff",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_68_52_6",
+      "k": 52,
+      "min_stab_wt": 45,
+      "mode": "f16",
+      "n": 68,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 562530,
+      "engine1_logicals_at_d": 562530,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          2,
+          17,
+          34,
+          35,
+          49
+        ],
+        "val": [
+          3,
+          5,
+          6,
+          15,
+          2,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "cb72cfc9c117580fbc56430b9d4625be9241914fce45563059d935df719f5ace",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_69_53_6",
+      "k": 53,
+      "min_stab_wt": 50,
+      "mode": "f16",
+      "n": 69,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 630555,
+      "engine1_logicals_at_d": 630555,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          5,
+          21,
+          35,
+          36,
+          45
+        ],
+        "val": [
+          15,
+          8,
+          15,
+          13,
+          9,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "8c2f8979c2380e516510baef967470433d98e29c7b2dd13badea394ea52d9fa4",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_70_54_6",
+      "k": 54,
+      "min_stab_wt": 49,
+      "mode": "f16",
+      "n": 70,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 675570,
+      "engine1_logicals_at_d": 675570,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          8,
+          31,
+          35,
+          36,
+          64
+        ],
+        "val": [
+          9,
+          14,
+          7,
+          8,
+          14,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "c57cd816041b4f72d14cedb167f9f059c7749dabaccc439a0760ae1d9f33ac09",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_71_55_6",
+      "k": 55,
+      "min_stab_wt": 50,
+      "mode": "f16",
+      "n": 71,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 734100,
+      "engine1_logicals_at_d": 734100,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          23,
+          30,
+          36,
+          37,
+          69
+        ],
+        "val": [
+          9,
+          12,
+          14,
+          4,
+          8,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "331ae285c34c973325ea09a1463c2098985bd7f3be04e175f4d1bb7fbb7c2988",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_72_56_6",
+      "k": 56,
+      "min_stab_wt": 52,
+      "mode": "f16",
+      "n": 72,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 775200,
+      "engine1_logicals_at_d": 775200,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          9,
+          22,
+          36,
+          37,
+          69
+        ],
+        "val": [
+          6,
+          11,
+          1,
+          10,
+          6,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "fe5a873809c4a2a7c3bd2a23d15aa0b9583cd25dda48dd3c16b8017b06cca19e",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_73_57_6",
+      "k": 57,
+      "min_stab_wt": 54,
+      "mode": "f16",
+      "n": 73,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 865080,
+      "engine1_logicals_at_d": 865080,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          4,
+          12,
+          37,
+          38,
+          73
+        ],
+        "val": [
+          6,
+          7,
+          8,
+          8,
+          7,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "8d216a3efb55b245cbab19d0077739beb92114b07077fa5b8a7d95996d2eb66e",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_74_58_6",
+      "k": 58,
+      "min_stab_wt": 54,
+      "mode": "f16",
+      "n": 74,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 917445,
+      "engine1_logicals_at_d": 917445,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          9,
+          34,
+          37,
+          38,
+          71
+        ],
+        "val": [
+          7,
+          15,
+          9,
+          9,
+          9,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "a9f4209c198c7be991879e4270a6ec73fca54216dd54bad4c5446b31bb84a963",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_75_59_6",
+      "k": 59,
+      "min_stab_wt": 55,
+      "mode": "f16",
+      "n": 75,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 990030,
+      "engine1_logicals_at_d": 990030,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          29,
+          35,
+          38,
+          39,
+          51
+        ],
+        "val": [
+          7,
+          8,
+          14,
+          8,
+          8,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "61828d9c620131399282c1b3c15b58366af0a8092a1fcd870135524c0443511b",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_76_60_6",
+      "k": 60,
+      "min_stab_wt": 56,
+      "mode": "f16",
+      "n": 76,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        8
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1082130,
+      "engine1_logicals_at_d": 1082130,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          10,
+          30,
+          38,
+          39,
+          76
+        ],
+        "val": [
+          14,
+          1,
+          13,
+          13,
+          1,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "62eee3f5f068ba9b903805b7ce49b7647555b2bec0608f0469c376c21a32ccc1",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_77_61_6",
+      "k": 61,
+      "min_stab_wt": 57,
+      "mode": "f16",
+      "n": 77,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1196820,
+      "engine1_logicals_at_d": 1196820,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          12,
+          22,
+          39,
+          40,
+          64
+        ],
+        "val": [
+          13,
+          5,
+          2,
+          4,
+          4,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "dcd7ef584f90938250577a5fe44118b10e3ee942020e90239509c34701285025",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_78_62_6",
+      "k": 62,
+      "min_stab_wt": 57,
+      "mode": "f16",
+      "n": 78,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1278960,
+      "engine1_logicals_at_d": 1278960,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          1,
+          13,
+          39,
+          40,
+          68
+        ],
+        "val": [
+          3,
+          4,
+          5,
+          4,
+          8,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "95ca96711a880208f385a095d777fcf59c57fa557c68d319a9756965b6455a24",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_79_63_6",
+      "k": 63,
+      "min_stab_wt": 59,
+      "mode": "f16",
+      "n": 79,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1342920,
+      "engine1_logicals_at_d": 1342920,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          17,
+          21,
+          40,
+          41,
+          77
+        ],
+        "val": [
+          14,
+          2,
+          13,
+          13,
+          9,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "7099e7339641bca16b8238f7b50eb5deeb5f4d5d04c8a9ca033eaba0ef47729d",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_80_64_6",
+      "k": 64,
+      "min_stab_wt": 60,
+      "mode": "f16",
+      "n": 80,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1482540,
+      "engine1_logicals_at_d": 1482540,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          10,
+          23,
+          40,
+          41,
+          66
+        ],
+        "val": [
+          15,
+          7,
+          5,
+          14,
+          1,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "302b82936e04f388946bb0cb61d2430dd38e2f2a796a8e2642228c19db4c1650",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_81_65_6",
+      "k": 65,
+      "min_stab_wt": 61,
+      "mode": "f16",
+      "n": 81,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1631325,
+      "engine1_logicals_at_d": 1631325,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          2,
+          38,
+          41,
+          42,
+          73
+        ],
+        "val": [
+          1,
+          12,
+          6,
+          3,
+          3,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "8eb0704d560fca0928d6bcd8956acf5f0539716e8490fd460c5355a6686243e8",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_82_66_6",
+      "k": 66,
+      "min_stab_wt": 61,
+      "mode": "f16",
+      "n": 82,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1758165,
+      "engine1_logicals_at_d": 1758165,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          29,
+          30,
+          41,
+          42,
+          78
+        ],
+        "val": [
+          8,
+          14,
+          9,
+          6,
+          10,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "9379b86c8ffdbcbbcd70877f3a99b8a97789847a07b06f957654ae5053001f44",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_83_67_6",
+      "k": 67,
+      "min_stab_wt": 62,
+      "mode": "f16",
+      "n": 83,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 1915140,
+      "engine1_logicals_at_d": 1915140,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          3,
+          41,
+          42,
+          43,
+          75
+        ],
+        "val": [
+          1,
+          7,
+          10,
+          11,
+          5,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "a7ea96f00909fb424e46a746cf09130b7abd7887560321d8bc2ac617ee9de42d",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_84_68_6",
+      "k": 68,
+      "min_stab_wt": 62,
+      "mode": "f16",
+      "n": 84,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2046240,
+      "engine1_logicals_at_d": 2046240,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          23,
+          40,
+          42,
+          43,
+          48
+        ],
+        "val": [
+          6,
+          3,
+          2,
+          3,
+          12,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "1495fe6f104ead1e87a854c9536f5cd6045b7ab40c7e43aab895aad568f24f80",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_85_69_6",
+      "k": 69,
+      "min_stab_wt": 63,
+      "mode": "f16",
+      "n": 85,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2184690,
+      "engine1_logicals_at_d": 2184690,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          26,
+          38,
+          43,
+          44,
+          71
+        ],
+        "val": [
+          10,
+          13,
+          1,
+          8,
+          8,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "41054d3e5196f75b0907a2bc1de95c6250435ef7c17d4a1fc7897efccf45762b",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_86_70_6",
+      "k": 70,
+      "min_stab_wt": 65,
+      "mode": "f16",
+      "n": 86,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2349480,
+      "engine1_logicals_at_d": 2349480,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          12,
+          28,
+          43,
+          44,
+          53
+        ],
+        "val": [
+          4,
+          13,
+          9,
+          14,
+          14,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "42d1d339c671ff3248c962c5548514e573766d216310e4a26a31382a25c72a65",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_87_71_6",
+      "k": 71,
+      "min_stab_wt": 66,
+      "mode": "f16",
+      "n": 87,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2516100,
+      "engine1_logicals_at_d": 2516100,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          4,
+          31,
+          44,
+          45,
+          85
+        ],
+        "val": [
+          1,
+          14,
+          1,
+          13,
+          13,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "5fdfe71ef3608fe212a3b3b057225c5b33bc24db73c5d80f0e88acf8aa699789",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_88_72_6",
+      "k": 72,
+      "min_stab_wt": 67,
+      "mode": "f16",
+      "n": 88,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2643060,
+      "engine1_logicals_at_d": 2643060,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          11,
+          22,
+          44,
+          45,
+          77
+        ],
+        "val": [
+          5,
+          8,
+          9,
+          11,
+          7,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "6c9bb55c19073d2736638af9ec9512957220b0b0b385b5dd0a252b1f509e0848",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_89_73_6",
+      "k": 73,
+      "min_stab_wt": 68,
+      "mode": "f16",
+      "n": 89,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 2877885,
+      "engine1_logicals_at_d": 2877885,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          2,
+          27,
+          45,
+          46,
+          89
+        ],
+        "val": [
+          1,
+          12,
+          5,
+          11,
+          14,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "2348a588717b6045186fd74cf017bd9d28a890780c92d34a6952aa263cb6fe4c",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_90_74_6",
+      "k": 74,
+      "min_stab_wt": 68,
+      "mode": "f16",
+      "n": 90,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 3083625,
+      "engine1_logicals_at_d": 3083625,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          5,
+          14,
+          45,
+          46,
+          80
+        ],
+        "val": [
+          3,
+          3,
+          2,
+          8,
+          11,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "01ce73950ff118fe2f8c04b8d134755147d96c4262205e35914942ae8be9d071",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_91_75_6",
+      "k": 75,
+      "min_stab_wt": 69,
+      "mode": "f16",
+      "n": 91,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 3314820,
+      "engine1_logicals_at_d": 3314820,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          19,
+          45,
+          46,
+          47,
+          72
+        ],
+        "val": [
+          4,
+          6,
+          14,
+          4,
+          4,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "4e47e4f42be3baf82738e68c9fbb9c51c278948b0008d576bfc7c71492709b4e",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_92_76_6",
+      "k": 76,
+      "min_stab_wt": 70,
+      "mode": "f16",
+      "n": 92,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 3525540,
+      "engine1_logicals_at_d": 3525540,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          6,
+          35,
+          46,
+          47,
+          82
+        ],
+        "val": [
+          11,
+          6,
+          11,
+          9,
+          3,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "31e5856adfd3412da55d2292cef978190f6075ad389ffc8a22faa9e68190e37e",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_93_77_6",
+      "k": 77,
+      "min_stab_wt": 71,
+      "mode": "f16",
+      "n": 93,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 3747075,
+      "engine1_logicals_at_d": 3747075,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          6,
+          40,
+          47,
+          48,
+          68
+        ],
+        "val": [
+          14,
+          15,
+          5,
+          8,
+          8,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "3522ca088ece486eeb54d8fb18054422b9ab7b25e349ad59cd92eb1707af9d5e",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_94_78_6",
+      "k": 78,
+      "min_stab_wt": 72,
+      "mode": "f16",
+      "n": 94,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 4003005,
+      "engine1_logicals_at_d": 4003005,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          23,
+          45,
+          47,
+          48,
+          76
+        ],
+        "val": [
+          3,
+          6,
+          12,
+          3,
+          10,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "99e41db0d96a03291af4d43b16f93dd20227d6b20e8928fccb115ee479d1074d",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_95_79_6",
+      "k": 79,
+      "min_stab_wt": 73,
+      "mode": "f16",
+      "n": 95,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 4265640,
+      "engine1_logicals_at_d": 4265640,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          38,
+          46,
+          48,
+          49,
+          74
+        ],
+        "val": [
+          1,
+          12,
+          8,
+          1,
+          1,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "c5c6f06f8fb5791a85ab508f1eaa689122591866ebe4521ce17b3771d6679e49",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_96_80_6",
+      "k": 80,
+      "min_stab_wt": 74,
+      "mode": "f16",
+      "n": 96,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 4556040,
+      "engine1_logicals_at_d": 4556040,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          18,
+          31,
+          48,
+          49,
+          74
+        ],
+        "val": [
+          3,
+          8,
+          15,
+          14,
+          1,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "cd589a9991d29805ed15a445cd6ac6008287a65be7489ba8e2e2ba84c82d8f4f",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_97_81_6",
+      "k": 81,
+      "min_stab_wt": 74,
+      "mode": "f16",
+      "n": 97,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 4825170,
+      "engine1_logicals_at_d": 4825170,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          25,
+          39,
+          49,
+          50,
+          88
+        ],
+        "val": [
+          10,
+          8,
+          15,
+          11,
+          5,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "7d74e607f77a6f2859777e771d66b852b51404dcff3309389cf4304a4bb9aeff",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_98_82_6",
+      "k": 82,
+      "min_stab_wt": 76,
+      "mode": "f16",
+      "n": 98,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 5280585,
+      "engine1_logicals_at_d": 5280585,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          12,
+          36,
+          49,
+          50,
+          77
+        ],
+        "val": [
+          11,
+          9,
+          12,
+          15,
+          15,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "947a25b310db9d5f294dd96cd9e45e4d49c08df4ae4ee3a2003f6828ebed4aa7",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_99_83_6",
+      "k": 83,
+      "min_stab_wt": 75,
+      "mode": "f16",
+      "n": 99,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    },
+    {
+      "codetables_before": [
+        5,
+        7
+      ],
+      "codetables_gain": 1,
+      "d": 6,
+      "dual_engine_agreement": true,
+      "engine1_A_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_A_d": 0,
+      "engine1_B_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine1_B_d": 5508120,
+      "engine1_logicals_at_d": 5508120,
+      "engine1_total_stabilizers": 4294967296,
+      "engine2_logical_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_stab_counts_below_d": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "engine2_witness": {
+        "pos": [
+          0,
+          39,
+          46,
+          50,
+          51,
+          99
+        ],
+        "val": [
+          6,
+          1,
+          4,
+          15,
+          2,
+          1
+        ],
+        "w": 6
+      },
+      "exact_optimal": false,
+      "generator_sha256": "91d46c492829cb12483f8357ab020ad69b48999626abbe119dc95c88e82d809b",
+      "gf2_symplectic_rank": 32,
+      "id": "rec_100_84_6",
+      "k": 84,
+      "min_stab_wt": 76,
+      "mode": "f16",
+      "n": 100,
+      "pure": true,
+      "r": 8,
+      "role": "record",
+      "s4": 16
+    }
+  ],
+  "codetables_last_change": "23.05.2024",
+  "codetables_pin_sha256": "3eeffba774043766d6fa21ce5398eb52577ac6c586e1df27754be81cdb685ba9",
+  "codetables_table_html_sha256": "6a69d743f623e0eabcfd465f47909332be7c554e78470e03c61c31539e93129b",
+  "compiler_flags": [
+    "-std=c11",
+    "-pedantic-errors",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DNDEBUG",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=all",
+    "-pthread"
+  ],
+  "direct_c_sha256": "7a0bac9b98744233edb1f9336c7684e1432c4d9fa289cf5f5f8b17d427ee761f",
+  "exact_optimal_count": 2,
+  "field": "GF(16)",
+  "macwilliams_c_sha256": "32a5d0cf2fe312525c9b7465598f32d4974c6b809b6b3bfadad9242917042bc9",
+  "mutual_independence_verified": true,
+  "pg_line_coverage": {
+    "pg10_4_affine_64": {
+      "complete_for_line_extension": false,
+      "missing_lines": 21,
+      "missing_points": 21,
+      "n": 64,
+      "projective_points": 1398101,
+      "s4": 11
+    },
+    "pg4_4_affine_64": {
+      "complete_for_line_extension": false,
+      "missing_lines": 21,
+      "missing_points": 21,
+      "n": 64,
+      "projective_points": 341,
+      "s4": 5
+    },
+    "rec_65_54_5": {
+      "complete_for_line_extension": true,
+      "missing_lines": 0,
+      "missing_points": 16,
+      "n": 65,
+      "projective_points": 1398101,
+      "s4": 11
+    },
+    "rec_65_60_3": {
+      "complete_for_line_extension": true,
+      "missing_lines": 0,
+      "missing_points": 16,
+      "n": 65,
+      "projective_points": 341,
+      "s4": 5
+    }
+  },
+  "phase1_certificates_sha256": "989f6ad2d1d8943fc5a8b854ff901049ec561985a6af3634916431465f97dbc2",
+  "primary_record_count": 36,
+  "prior_art_pin_sha256": "d7c8062d04a1aaeb60753ea2b9bed4c374416a2a5bcb8120d02634d003174b7f",
+  "q": 4,
+  "records_json_sha256": "897012032505113adc9a7d0d0d4feb20e05b90be91e17b9c222b9a530cd0e2a8",
+  "schema_version": 1,
+  "tamper_controls": {
+    "dropped_row_dual_engine_match": true,
+    "dropped_row_supercode_d": 1,
+    "dropped_row_supercode_s4": 7,
+    "dropped_row_supercode_total_stabilizers": 16384,
+    "f16_tamper_rejected_engine1_rc": 2,
+    "f16_tamper_rejected_engine2_rc": 2,
+    "f16_tamper_rejected_python": true,
+    "gf4_tamper_rejected_engine1_rc": 2,
+    "gf4_tamper_rejected_engine2_rc": 2,
+    "gf4_tamper_rejected_python": true
+  }
+}

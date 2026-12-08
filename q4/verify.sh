@@ -4,25 +4,36 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT_DIR"
 
-echo "[1/4] Verifying SHA-256 checksums..."
-sha256sum -c CHECKSUMS.sha256
+export PYTHONDONTWRITEBYTECODE=1
+PY="${PYTHON:-$(command -v python3.12 || command -v python3)}"
 
-PYTHON_BIN="${PYTHON_BIN:-python3}"
-if command -v uv >/dev/null 2>&1 && [[ -z "${PYTHON_BIN_EXPLICIT:-}" ]]; then
-  RUN_PY=(env PYTHONDONTWRITEBYTECODE=1 uv run --python 3.12 python)
-  RUN_PYTEST=(env PYTHONDONTWRITEBYTECODE=1 uv run --python 3.12 pytest)
+if command -v uv >/dev/null 2>&1; then
+    RUN_PY=(uv run --python 3.12 python -O)
+    RUN_PYTEST=(uv run --python 3.12 --with pytest pytest -v -W error)
 else
-  RUN_PY=(env PYTHONDONTWRITEBYTECODE=1 "$PYTHON_BIN")
-  RUN_PYTEST=(env PYTHONDONTWRITEBYTECODE=1 "$PYTHON_BIN" -m pytest)
+    RUN_PY=("$PY" -O)
+    RUN_PYTEST=("$PY" -m pytest -v -W error)
 fi
 
-echo "[2/4] Verifying deterministic note rendering (read-only, python -O)..."
-"${RUN_PY[@]}" -O scripts/render_codetables_q4_note.py --check
+echo "==> [1/7] Verifying SHA-256 checksums"
+sha256sum -c --strict CHECKSUMS.sha256
 
-echo "[3/4] Running full dual-engine certification (read-only, python -O)..."
-"${RUN_PY[@]}" -O scripts/certify_codetables_q4.py --check --threads 3
+echo "==> [2/7] Phase 1 deterministic note check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/render_codetables_q4_note.py --check
 
-echo "[4/4] Running offline test suite..."
-"${RUN_PYTEST[@]}" -v -W error tests/test_codetables_q4.py
+echo "==> [3/7] Phase 1 dual-engine strict-UBSan certification check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/certify_codetables_q4.py --check --threads 3
 
-echo "ALL CHECKS PASSED."
+echo "==> [4/7] Phase 1 pytest suite (-W error)"
+"${RUN_PYTEST[@]}" tests/test_codetables_q4.py
+
+echo "==> [5/7] Phase 2 deterministic note check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/render_codetables_q4_phase2_note.py --check
+
+echo "==> [6/7] Phase 2 dual-engine strict-UBSan + PG(4,4)/PG(10,4) certification check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/certify_codetables_q4_phase2.py --check --threads 3
+
+echo "==> [7/7] Phase 2 pytest suite (-W error)"
+"${RUN_PYTEST[@]}" tests/test_codetables_q4_phase2.py
+
+echo "==> ALL 7/7 CHECKS PASSED"
