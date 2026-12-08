@@ -10,7 +10,7 @@ Consolidated collection of exact-certified quantum stabilizer codes `[[n, k, d]]
 | [`q3/`](./q3) | 15 | yes | `81098bb141` | Dual-engine exact-certified ternary (q=3) quantum stabilizer code records improving codetables.de |
 | [`q4/`](./q4) | 17 | yes | `941ed349f4` | Nine dual-engine certified ququart (q=4, GF(16)/GF(4)) quantum stabilizer code records (including exact-optimal [[31,21,5]]_4) improving codetables.de lower bounds |
 | [`q5/`](./q5) | 17 | yes | `f5f1e424f0` | Nine dual-engine certified pure quinary (q=5, GF(25)) quantum stabilizer code records (5 exact-optimal) improving codetables.de lower bounds |
-| [`q7/`](./q7) | 17 | yes | `c4f66e143e` | 8 dual-engine strict-UBSan C11 certified septenary (q=7, GF(49)/GF(7)) quantum stabilizer code records vs. codetables.de (7 exact-optimal) |
+| [`q7/`](./q7) | 29 | yes | `6cc878ed6c` | 24 dual-engine strict-UBSan C11 certified septenary (q=7, GF(49)/GF(7)) quantum stabilizer code records (Phases 1–2, 23 exact-optimal, n <= 69) vs. codetables.de with live PG(4,49) completeness |
 | [`q8/`](./q8) | 30 | yes | `705a72e86e` | 14 exact-optimal pure GF(64)-linear octonary (q=8) quantum stabilizer code records (Phases 1–2, n = 71..83) vs. codetables.de with dual strict-UBSan C11 certification and live PG(4,64) completeness |
 
 ## Quick Integrity Check
