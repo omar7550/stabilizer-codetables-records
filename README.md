@@ -7,7 +7,7 @@ Consolidated collection of exact-certified quantum stabilizer codes `[[n, k, d]]
 | Folder | Files | `verify.sh` | Source Commit | Summary |
 | :--- | ---: | :---: | :--- | :--- |
 | [`q2/`](./q2) | 31 | yes | `3f802141b1` | Fourteen dual-engine certified binary (q=2) stabilizer code records (Phases 7–8, n <= 119, r <= 30) improving codetables.de (offline verifiable) |
-| [`q3/`](./q3) | 27 | yes | `35963e319f` | 31 dual-engine strict-UBSan C11 certified ternary (q=3, GF(9)/GF(3)) quantum stabilizer code records (Phases 1–2, 9 exact-optimal, n <= 100) vs. codetables.de with live PG(5,9) completeness |
+| [`q3/`](./q3) | 27 | yes | `5e3e970a6a` | 31 dual-engine strict-UBSan C11 certified ternary (q=3, GF(9)/GF(3)) quantum stabilizer code records (Phases 1–2, 9 exact-optimal, n <= 100) vs. codetables.de with live PG(5,9) completeness |
 | [`q4/`](./q4) | 29 | yes | `4be6ea24ed` | 45 dual-engine strict-UBSan C11 certified ququart (q=4, GF(16)/GF(4)) quantum stabilizer code records (Phases 1–2, 3 exact-optimal, n <= 100) vs. codetables.de with live PG(4,4)/PG(10,4) line completeness |
 | [`q5/`](./q5) | 29 | yes | `6bcc669d05` | 11 dual-engine strict-UBSan C11 certified pure quinary (q=5, GF(25)) quantum stabilizer code records (Phases 1–2, 5 exact-optimal, n <= 100, including [[65,47,7]]_5 & [[68,50,7]]_5) vs. codetables.de |
 | [`q7/`](./q7) | 29 | yes | `6cc878ed6c` | 24 dual-engine strict-UBSan C11 certified septenary (q=7, GF(49)/GF(7)) quantum stabilizer code records (Phases 1–2, 23 exact-optimal, n <= 69) vs. codetables.de with live PG(4,49) completeness |

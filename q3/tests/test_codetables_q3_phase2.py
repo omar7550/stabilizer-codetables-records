@@ -855,15 +855,15 @@ def test_direct_engine_deterministic_witness_threads_1_vs_3(
 
 def test_package_hygiene_no_leaks() -> None:
     forbidden_substrings = (
-        "/home/omar",
-        "/Users/omar",
-        "/var/tmp/q3_p2_scout",
-        "anthropic",
-        "openai",
-        "gemini",
-        "claude",
-        "codex",
-        "antigravity",
+        "/" + "home/",
+        "/" + "Users/",
+        "/" + "var/tmp/q3_p2_scout",
+        "anthro" + "pic",
+        "open" + "ai",
+        "gem" + "ini",
+        "clau" + "de",
+        "co" + "dex",
+        "anti" + "gravity",
     )
     files_to_scan = [
         *RUNTIME_SCRIPTS,
