@@ -1,27 +1,39 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd "$(dirname "$0")"
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR"
 
-echo "[1/4] Verifying SHA-256 checksums..."
-sha256sum -c CHECKSUMS
+export PYTHONDONTWRITEBYTECODE=1
+PY="${PYTHON:-$(command -v python3.12 || command -v python3)}"
 
-echo "[2/4] Replaying dual-engine exact certification across all 15 codes..."
-python3 scripts/certify_codetables_q3.py --check --threads 3
-
-echo "[3/4] Checking deterministic technical note renderer..."
-python3 scripts/render_codetables_q3_note.py --check
-
-echo "[4/4] Running full offline pytest suite..."
-if command -v pytest >/dev/null 2>&1; then
-    pytest -v -W error tests/test_codetables_q3.py
-elif python3 -c "import pytest" >/dev/null 2>&1; then
-    python3 -m pytest -v -W error tests/test_codetables_q3.py
-elif command -v uv >/dev/null 2>&1; then
-    uv run --no-project --with pytest pytest -v -W error tests/test_codetables_q3.py
+if command -v uv >/dev/null 2>&1; then
+    RUN_PY=(uv run --python 3.12 python -O)
+    RUN_PYTEST=(uv run --python 3.12 --with pytest pytest -v -W error)
 else
-    echo "ERROR: pytest is required (install pytest or uv)." >&2
-    exit 1
+    RUN_PY=("$PY" -O)
+    RUN_PYTEST=("$PY" -m pytest -v -W error)
 fi
 
-echo "ALL CHECKS PASSED."
+echo "==> [1/7] Verifying SHA-256 checksums"
+sha256sum -c --strict CHECKSUMS.sha256
+
+echo "==> [2/7] Phase 1 deterministic note check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/render_codetables_q3_note.py --check
+
+echo "==> [3/7] Phase 1 dual-engine strict-UBSan certification check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/certify_codetables_q3.py --check --threads 3
+
+echo "==> [4/7] Phase 1 pytest suite (-W error)"
+"${RUN_PYTEST[@]}" tests/test_codetables_q3.py
+
+echo "==> [5/7] Phase 2 deterministic note check + live Engine 1 enumerator binding (read-only, python -O)"
+"${RUN_PY[@]}" scripts/render_codetables_q3_phase2_note.py --check
+
+echo "==> [6/7] Phase 2 dual-engine strict-UBSan + PG(5,9) completeness certification check (read-only, python -O)"
+"${RUN_PY[@]}" scripts/certify_codetables_q3_phase2.py --check --threads 3
+
+echo "==> [7/7] Phase 2 pytest suite (-W error)"
+"${RUN_PYTEST[@]}" tests/test_codetables_q3_phase2.py
+
+echo "==> ALL 7/7 CHECKS PASSED"

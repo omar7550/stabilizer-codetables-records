@@ -13,10 +13,10 @@
     {
       "folder": "q3",
       "previous_repo": "omar7550/ternary-stabilizer-codetables-records",
-      "imported_commit": "81098bb141209ce889fff443564195e3533f5bfc",
-      "file_count": 15,
+      "imported_commit": "35963e319f00a2d9f48809a319b3078f98fb9d20",
+      "file_count": 27,
       "has_verify_sh": true,
-      "has_checksums": false
+      "has_checksums": true
     },
     {
       "folder": "q4",
